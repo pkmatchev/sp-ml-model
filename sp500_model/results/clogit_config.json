@@ -1,0 +1,25 @@
+{
+ "split_date": "2021-01-01",
+ "l2": 0.01,
+ "features": [
+  "log_mcap_ratio",
+  "log_rank_in_pool",
+  "growth_1q",
+  "growth_1q_missing",
+  "growth_4q",
+  "growth_4q_missing",
+  "in_mid400",
+  "log_q_in_mid400",
+  "in_sml600",
+  "was_in_sp500",
+  "seasoned_4q",
+  "log_rank_among_mid400",
+  "ni_missing",
+  "viability_fail",
+  "n_pos_q8",
+  "earnings_yield",
+  "log_total_mcap_ratio",
+  "sector_gap",
+  "same_sector_as_removed"
+ ]
+}

@@ -1,0 +1,22 @@
+year,min_mcap_bn_jan1,min_mcap_bn_dec31,mcap_changes_in_year,min_iwf_dec31,float_mcap_rule_dec31,liq_ratio_dec31,liq_basis_dec31,min_monthly_vol_dec31,financial_viability_dec31,ipo_seasoning_dec31,multi_class_allowed_dec31,bdc_eligible_dec31,mortgage_reit_eligible_dec31
+2006,4.0,4.0,,0.5,,0.3,unadjusted,,four consecutive quarters of positive as,6-12 (guideline),True,True,False
+2007,4.0,5.0,2007-07-18->5.0,0.5,,0.3,unadjusted,,four consecutive quarters of positive as,6-12 (guideline),True,True,False
+2008,5.0,3.0,2008-09-25->4.0; 2008-12-18->3.0,0.5,,0.3,unadjusted,,four consecutive quarters of positive as,6-12 (guideline),True,True,False
+2009,3.0,3.5,2009-12-09->3.5,0.5,,0.3,unadjusted,,four consecutive quarters of positive as,6-12 (guideline),True,True,False
+2010,3.5,3.5,,0.5,,1.0,float-adjusted,250000,four consecutive quarters of positive as,6-12 (guideline),True,True,False
+2011,3.5,4.0,2011-02-16->4.0,0.5,,1.0,float-adjusted,250000,four consecutive quarters of positive as,6-12 (guideline),True,True,False
+2012,4.0,4.0,,0.5,,1.0,float-adjusted,250000,four consecutive quarters of positive as,6-12 (guideline),True,True,False
+2013,4.0,4.6,2013-06-19->4.6,0.5,,1.0,float-adjusted,250000,four consecutive quarters of positive as,6-12 (guideline),True,True,True
+2014,4.6,5.3,2014-07-16->5.3,0.5,,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,6-12 (guideline),True,False,True
+2015,5.3,5.3,,0.5,,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,6-12 (guideline),True,False,True
+2016,5.3,5.3,,0.5,,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,6-12 (guideline),True,False,True
+2017,5.3,6.1,2017-03-10->6.1,0.5,,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,False,False,True
+2018,6.1,6.1,,0.5,,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,False,False,True
+2019,6.1,8.2,2019-02-20->8.2,0.1,0.5,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,False,False,True
+2020,8.2,9.8,2020-12-08->9.8,0.1,0.5,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,False,False,True
+2021,9.8,13.1,2021-03-17->11.8; 2021-06-03->13.1,0.1,0.5,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,False,False,True
+2022,13.1,14.6,2022-03-04->14.6,0.1,0.5,1.0,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,False,False,True
+2023,14.6,14.5,2023-01-04->12.7; 2023-07-05->14.5,0.1,0.5,0.75,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,True,False,True
+2024,14.5,18.0,2024-01-02->15.8; 2024-04-01->18.0,0.1,0.5,0.75,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,True,False,True
+2025,18.0,22.7,2025-01-02->20.5; 2025-07-01->22.7,0.1,0.5,0.75,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,True,False,True
+2026,22.7,22.7,,0.1,0.5,0.75,float-adjusted,250000,sum of last 4 quarters' GAAP earnings > ,12,True,False,True

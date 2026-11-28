@@ -1,0 +1,30 @@
+strategy,label,weighting,held,cagr,vol,sharpe,max_drawdown,xs_vs_pool_ann,total_return,coverage
+MDY,MidCap 400 (MDY),benchmark,,9.4,19.9,0.55,-42.2,,217.5,
+SPY,S&P 500 (SPY),benchmark,,13.2,17.1,0.81,-33.7,,395.5,
+RSP,S&P 500 equal wt (RSP),benchmark,,10.9,17.5,0.68,-39.0,,278.4,
+top1_eq,Top 1 equal,equal,1,12.2,38.9,0.49,-60.0,7.2,341.7,88.1
+top2_eq,Top 2 equal,equal,2,12.5,33.0,0.52,-52.6,5.3,357.9,86.9
+top3_eq,Top 3 equal,equal,3,13.4,29.9,0.57,-44.5,5.1,405.8,85.3
+top5_eq,Top 5 equal,equal,5,17.9,28.1,0.73,-40.6,8.4,730.1,83.6
+top7_eq,Top 7 equal,equal,7,19.3,26.1,0.81,-42.6,9.1,869.4,84.4
+top10_eq,Top 10 equal,equal,10,18.6,25.2,0.81,-45.9,8.2,798.8,84.3
+top15_eq,Top 15 equal,equal,15,16.1,25.6,0.71,-45.6,6.2,583.0,83.6
+top20_eq,Top 20 equal,equal,20,17.6,25.0,0.78,-41.2,7.4,709.5,83.0
+rank21-50_eq,Ranks 21-50,equal,,9.3,22.9,0.5,-45.8,-0.5,212.9,78.1
+pool_eq,All candidates,equal,,10.4,20.5,0.59,-41.3,0.0,258.3,75.2
+top1_prob,Top 1 prob.,probability,1,12.2,38.9,0.49,-60.0,7.2,341.7,88.1
+top2_prob,Top 2 prob.,probability,2,10.9,34.3,0.48,-54.6,4.3,280.0,86.9
+top3_prob,Top 3 prob.,probability,3,12.2,32.0,0.52,-45.4,4.7,341.4,85.3
+top5_prob,Top 5 prob.,probability,5,13.3,30.6,0.56,-44.2,5.2,397.0,83.6
+top7_prob,Top 7 prob.,probability,7,13.6,29.5,0.58,-43.1,5.1,416.4,84.4
+top10_prob,Top 10 prob.,probability,10,14.1,28.8,0.6,-40.9,5.4,447.9,84.3
+top15_prob,Top 15 prob.,probability,15,14.1,28.3,0.61,-41.0,5.2,447.8,83.6
+top20_prob,Top 20 prob.,probability,20,14.8,27.9,0.63,-40.2,5.7,487.9,83.0
+top1_mcap,Top 1 mkt cap,market cap,1,12.2,38.9,0.49,-60.0,7.2,341.7,88.1
+top2_mcap,Top 2 mkt cap,market cap,2,13.7,36.5,0.54,-54.3,7.5,419.8,86.9
+top3_mcap,Top 3 mkt cap,market cap,3,11.8,34.2,0.5,-54.8,5.0,320.3,85.3
+top5_mcap,Top 5 mkt cap,market cap,5,14.7,33.7,0.58,-50.3,7.4,483.9,83.6
+top7_mcap,Top 7 mkt cap,market cap,7,20.4,31.8,0.75,-52.2,11.7,995.9,84.4
+top10_mcap,Top 10 mkt cap,market cap,10,19.8,29.8,0.76,-52.0,10.5,927.8,84.3
+top15_mcap,Top 15 mkt cap,market cap,15,17.9,29.7,0.71,-51.5,8.9,735.0,83.6
+top20_mcap,Top 20 mkt cap,market cap,20,19.3,28.4,0.76,-47.6,9.7,866.4,83.0

@@ -1,0 +1,222 @@
+factor,group,order,year,logit_coef,gbt_share
+Size rank among all candidates,Size,0,2014,1.0586,40.95
+Size rank among all candidates,Size,0,2015,0.839,31.98
+Size rank among all candidates,Size,0,2016,1.0007,40.34
+Size rank among all candidates,Size,0,2017,0.9162,42.21
+Size rank among all candidates,Size,0,2018,0.9078,35.59
+Size rank among all candidates,Size,0,2019,0.9152,36.64
+Size rank among all candidates,Size,0,2020,0.8107,33.99
+Size rank among all candidates,Size,0,2021,0.8808,21.22
+Size rank among all candidates,Size,0,2022,0.7034,15.9
+Size rank among all candidates,Size,0,2023,0.5955,11.18
+Size rank among all candidates,Size,0,2024,0.7074,15.29
+Size rank among all candidates,Size,0,2025,0.7917,18.28
+Size rank among all candidates,Size,0,2026,0.6235,18.98
+Size rank within MidCap 400,Size,1,2014,0.7163,31.06
+Size rank within MidCap 400,Size,1,2015,0.6946,39.5
+Size rank within MidCap 400,Size,1,2016,0.8168,33.65
+Size rank within MidCap 400,Size,1,2017,0.8115,32.3
+Size rank within MidCap 400,Size,1,2018,0.8468,40.27
+Size rank within MidCap 400,Size,1,2019,0.8237,41.26
+Size rank within MidCap 400,Size,1,2020,0.8464,37.32
+Size rank within MidCap 400,Size,1,2021,0.9399,38.56
+Size rank within MidCap 400,Size,1,2022,1.071,47.05
+Size rank within MidCap 400,Size,1,2023,1.1219,50.38
+Size rank within MidCap 400,Size,1,2024,1.1259,43.27
+Size rank within MidCap 400,Size,1,2025,1.1178,34.99
+Size rank within MidCap 400,Size,1,2026,1.1595,36.15
+Total market cap vs S&P minimum,Size,2,2014,-0.1523,2.98
+Total market cap vs S&P minimum,Size,2,2015,-0.0472,2.27
+Total market cap vs S&P minimum,Size,2,2016,-0.095,1.99
+Total market cap vs S&P minimum,Size,2,2017,-0.0242,1.49
+Total market cap vs S&P minimum,Size,2,2018,-0.0107,3.05
+Total market cap vs S&P minimum,Size,2,2019,0.018,1.77
+Total market cap vs S&P minimum,Size,2,2020,0.3721,14.0
+Total market cap vs S&P minimum,Size,2,2021,0.2778,22.69
+Total market cap vs S&P minimum,Size,2,2022,0.3456,21.47
+Total market cap vs S&P minimum,Size,2,2023,0.5535,15.93
+Total market cap vs S&P minimum,Size,2,2024,0.4528,15.35
+Total market cap vs S&P minimum,Size,2,2025,0.4115,16.09
+Total market cap vs S&P minimum,Size,2,2026,0.3341,14.78
+Float market cap vs S&P minimum,Size,3,2014,-0.1523,11.4
+Float market cap vs S&P minimum,Size,3,2015,-0.0472,11.68
+Float market cap vs S&P minimum,Size,3,2016,-0.095,14.05
+Float market cap vs S&P minimum,Size,3,2017,-0.0242,12.64
+Float market cap vs S&P minimum,Size,3,2018,-0.0107,11.76
+Float market cap vs S&P minimum,Size,3,2019,0.018,10.55
+Float market cap vs S&P minimum,Size,3,2020,-0.1778,5.25
+Float market cap vs S&P minimum,Size,3,2021,-0.1812,8.57
+Float market cap vs S&P minimum,Size,3,2022,-0.1537,6.19
+Float market cap vs S&P minimum,Size,3,2023,-0.247,12.95
+Float market cap vs S&P minimum,Size,3,2024,-0.1533,16.87
+Float market cap vs S&P minimum,Size,3,2025,-0.0906,21.04
+Float market cap vs S&P minimum,Size,3,2026,0.1841,17.67
+MidCap 400 member,Index membership,4,2014,-0.8866,1.6
+MidCap 400 member,Index membership,4,2015,-0.8118,0.28
+MidCap 400 member,Index membership,4,2016,-0.796,0.79
+MidCap 400 member,Index membership,4,2017,-0.8065,0.8
+MidCap 400 member,Index membership,4,2018,-1.0737,1.29
+MidCap 400 member,Index membership,4,2019,-0.9224,1.48
+MidCap 400 member,Index membership,4,2020,-0.8691,1.42
+MidCap 400 member,Index membership,4,2021,-0.8495,0.54
+MidCap 400 member,Index membership,4,2022,-1.0304,1.44
+MidCap 400 member,Index membership,4,2023,-1.2245,1.96
+MidCap 400 member,Index membership,4,2024,-1.1854,0.37
+MidCap 400 member,Index membership,4,2025,-0.9199,0.76
+MidCap 400 member,Index membership,4,2026,-1.1675,0.64
+Time in MidCap 400,Index membership,5,2014,0.0138,1.84
+Time in MidCap 400,Index membership,5,2015,0.0456,1.29
+Time in MidCap 400,Index membership,5,2016,-0.1572,1.39
+Time in MidCap 400,Index membership,5,2017,-0.1181,2.14
+Time in MidCap 400,Index membership,5,2018,0.0959,3.36
+Time in MidCap 400,Index membership,5,2019,0.0576,4.34
+Time in MidCap 400,Index membership,5,2020,-0.0241,2.78
+Time in MidCap 400,Index membership,5,2021,-0.1677,3.17
+Time in MidCap 400,Index membership,5,2022,-0.1951,3.37
+Time in MidCap 400,Index membership,5,2023,-0.206,2.99
+Time in MidCap 400,Index membership,5,2024,-0.2439,2.58
+Time in MidCap 400,Index membership,5,2025,-0.4533,1.15
+Time in MidCap 400,Index membership,5,2026,-0.3632,1.65
+SmallCap 600 member,Index membership,6,2014,-0.1496,0.0
+SmallCap 600 member,Index membership,6,2015,-0.1707,0.0
+SmallCap 600 member,Index membership,6,2016,-0.1478,0.0
+SmallCap 600 member,Index membership,6,2017,-0.1654,0.0
+SmallCap 600 member,Index membership,6,2018,-0.1923,0.0
+SmallCap 600 member,Index membership,6,2019,0.0597,0.0
+SmallCap 600 member,Index membership,6,2020,0.1243,0.0
+SmallCap 600 member,Index membership,6,2021,0.1203,0.0
+SmallCap 600 member,Index membership,6,2022,0.0603,0.0
+SmallCap 600 member,Index membership,6,2023,0.0441,0.0
+SmallCap 600 member,Index membership,6,2024,0.0532,0.0
+SmallCap 600 member,Index membership,6,2025,0.096,0.0
+SmallCap 600 member,Index membership,6,2026,0.4593,0.0
+Former S&P 500 member,Index membership,7,2014,0.2431,1.08
+Former S&P 500 member,Index membership,7,2015,0.2574,1.32
+Former S&P 500 member,Index membership,7,2016,0.2539,0.34
+Former S&P 500 member,Index membership,7,2017,0.1995,0.0
+Former S&P 500 member,Index membership,7,2018,0.1264,0.07
+Former S&P 500 member,Index membership,7,2019,0.1553,0.03
+Former S&P 500 member,Index membership,7,2020,0.0874,0.04
+Former S&P 500 member,Index membership,7,2021,0.112,0.0
+Former S&P 500 member,Index membership,7,2022,0.1148,0.03
+Former S&P 500 member,Index membership,7,2023,0.2049,0.0
+Former S&P 500 member,Index membership,7,2024,0.1962,0.0
+Former S&P 500 member,Index membership,7,2025,0.1564,0.0
+Former S&P 500 member,Index membership,7,2026,0.1208,0.0
+"Years above size cut, not added",Index membership,8,2014,0.2424,1.32
+"Years above size cut, not added",Index membership,8,2015,0.2793,1.95
+"Years above size cut, not added",Index membership,8,2016,0.2917,0.3
+"Years above size cut, not added",Index membership,8,2017,0.325,0.45
+"Years above size cut, not added",Index membership,8,2018,0.3462,0.19
+"Years above size cut, not added",Index membership,8,2019,0.2487,0.06
+"Years above size cut, not added",Index membership,8,2020,0.3414,0.17
+"Years above size cut, not added",Index membership,8,2021,0.359,0.37
+"Years above size cut, not added",Index membership,8,2022,0.3459,0.3
+"Years above size cut, not added",Index membership,8,2023,0.4,0.39
+"Years above size cut, not added",Index membership,8,2024,0.3491,0.25
+"Years above size cut, not added",Index membership,8,2025,0.3717,0.71
+"Years above size cut, not added",Index membership,8,2026,0.223,0.72
+Fails profitability rule,Earnings,9,2014,-0.0998,0.0
+Fails profitability rule,Earnings,9,2015,-0.0313,0.47
+Fails profitability rule,Earnings,9,2016,-0.0881,0.3
+Fails profitability rule,Earnings,9,2017,-0.3293,0.89
+Fails profitability rule,Earnings,9,2018,-0.365,0.72
+Fails profitability rule,Earnings,9,2019,-0.4139,0.33
+Fails profitability rule,Earnings,9,2020,-0.4735,0.99
+Fails profitability rule,Earnings,9,2021,-0.5503,1.27
+Fails profitability rule,Earnings,9,2022,-0.4393,1.32
+Fails profitability rule,Earnings,9,2023,-0.3713,2.08
+Fails profitability rule,Earnings,9,2024,-0.5358,2.62
+Fails profitability rule,Earnings,9,2025,-0.4779,1.7
+Fails profitability rule,Earnings,9,2026,-0.4991,3.12
+Profitable quarters (of last 8),Earnings,10,2014,0.1576,0.25
+Profitable quarters (of last 8),Earnings,10,2015,0.193,0.23
+Profitable quarters (of last 8),Earnings,10,2016,0.1904,1.09
+Profitable quarters (of last 8),Earnings,10,2017,0.1817,0.3
+Profitable quarters (of last 8),Earnings,10,2018,0.1534,0.4
+Profitable quarters (of last 8),Earnings,10,2019,0.1316,0.13
+Profitable quarters (of last 8),Earnings,10,2020,0.079,0.38
+Profitable quarters (of last 8),Earnings,10,2021,0.0191,0.72
+Profitable quarters (of last 8),Earnings,10,2022,0.1122,0.43
+Profitable quarters (of last 8),Earnings,10,2023,0.2684,0.61
+Profitable quarters (of last 8),Earnings,10,2024,0.1595,1.15
+Profitable quarters (of last 8),Earnings,10,2025,0.2046,1.71
+Profitable quarters (of last 8),Earnings,10,2026,0.1469,1.37
+No earnings data,Earnings,11,2014,-0.072,0.0
+No earnings data,Earnings,11,2015,-0.1372,0.0
+No earnings data,Earnings,11,2016,-0.0739,0.31
+No earnings data,Earnings,11,2017,-0.0239,1.15
+No earnings data,Earnings,11,2018,-0.1714,0.46
+No earnings data,Earnings,11,2019,-0.3282,0.23
+No earnings data,Earnings,11,2020,-0.2498,0.61
+No earnings data,Earnings,11,2021,-0.1867,0.5
+No earnings data,Earnings,11,2022,-0.185,0.18
+No earnings data,Earnings,11,2023,-0.1986,0.03
+No earnings data,Earnings,11,2024,-0.2718,0.03
+No earnings data,Earnings,11,2025,-0.0022,0.45
+No earnings data,Earnings,11,2026,-0.1579,0.1
+Earnings yield,Earnings,12,2014,-0.0722,0.72
+Earnings yield,Earnings,12,2015,-0.0567,0.88
+Earnings yield,Earnings,12,2016,-0.0219,1.24
+Earnings yield,Earnings,12,2017,-0.0872,2.21
+Earnings yield,Earnings,12,2018,-0.1882,1.27
+Earnings yield,Earnings,12,2019,-0.1851,1.61
+Earnings yield,Earnings,12,2020,-0.0571,1.09
+Earnings yield,Earnings,12,2021,0.0167,0.55
+Earnings yield,Earnings,12,2022,-0.0522,0.54
+Earnings yield,Earnings,12,2023,-0.1147,0.28
+Earnings yield,Earnings,12,2024,-0.1689,0.48
+Earnings yield,Earnings,12,2025,-0.0257,1.17
+Earnings yield,Earnings,12,2026,-0.0271,0.97
+"Market-cap growth, 4 quarters",Growth,13,2014,0.1241,1.2
+"Market-cap growth, 4 quarters",Growth,13,2015,0.1892,1.88
+"Market-cap growth, 4 quarters",Growth,13,2016,0.2217,1.66
+"Market-cap growth, 4 quarters",Growth,13,2017,0.2523,2.25
+"Market-cap growth, 4 quarters",Growth,13,2018,0.2246,0.68
+"Market-cap growth, 4 quarters",Growth,13,2019,0.3751,0.87
+"Market-cap growth, 4 quarters",Growth,13,2020,0.3395,0.21
+"Market-cap growth, 4 quarters",Growth,13,2021,0.3897,1.03
+"Market-cap growth, 4 quarters",Growth,13,2022,0.3593,1.18
+"Market-cap growth, 4 quarters",Growth,13,2023,0.3525,0.68
+"Market-cap growth, 4 quarters",Growth,13,2024,0.3148,1.52
+"Market-cap growth, 4 quarters",Growth,13,2025,0.3303,1.29
+"Market-cap growth, 4 quarters",Growth,13,2026,0.1015,1.01
+"Market-cap growth, 1 quarter",Growth,14,2014,0.0354,1.45
+"Market-cap growth, 1 quarter",Growth,14,2015,0.0534,1.55
+"Market-cap growth, 1 quarter",Growth,14,2016,-0.095,0.41
+"Market-cap growth, 1 quarter",Growth,14,2017,-0.0614,0.22
+"Market-cap growth, 1 quarter",Growth,14,2018,0.0352,0.12
+"Market-cap growth, 1 quarter",Growth,14,2019,0.0172,0.0
+"Market-cap growth, 1 quarter",Growth,14,2020,-0.0532,0.52
+"Market-cap growth, 1 quarter",Growth,14,2021,-0.1102,0.5
+"Market-cap growth, 1 quarter",Growth,14,2022,0.0689,0.47
+"Market-cap growth, 1 quarter",Growth,14,2023,0.0205,0.52
+"Market-cap growth, 1 quarter",Growth,14,2024,-0.042,0.2
+"Market-cap growth, 1 quarter",Growth,14,2025,-0.1061,0.16
+"Market-cap growth, 1 quarter",Growth,14,2026,-0.0482,1.96
+Multi-class shares (banned 2017-23),Rules,15,2014,0.0,0.0
+Multi-class shares (banned 2017-23),Rules,15,2015,0.0,0.0
+Multi-class shares (banned 2017-23),Rules,15,2016,0.0,0.0
+Multi-class shares (banned 2017-23),Rules,15,2017,0.0,0.0
+Multi-class shares (banned 2017-23),Rules,15,2018,-0.0507,0.0
+Multi-class shares (banned 2017-23),Rules,15,2019,-0.0992,0.0
+Multi-class shares (banned 2017-23),Rules,15,2020,-0.1505,0.0
+Multi-class shares (banned 2017-23),Rules,15,2021,-0.1545,0.0
+Multi-class shares (banned 2017-23),Rules,15,2022,-0.1642,0.0
+Multi-class shares (banned 2017-23),Rules,15,2023,-0.1707,0.0
+Multi-class shares (banned 2017-23),Rules,15,2024,-0.1678,0.0
+Multi-class shares (banned 2017-23),Rules,15,2025,-0.1541,0.0
+Multi-class shares (banned 2017-23),Rules,15,2026,-0.1524,0.0
+Sector underweight in S&P 500,Sector,16,2014,0.1143,3.64
+Sector underweight in S&P 500,Sector,16,2015,0.1039,3.72
+Sector underweight in S&P 500,Sector,16,2016,0.0795,1.34
+Sector underweight in S&P 500,Sector,16,2017,0.0987,0.89
+Sector underweight in S&P 500,Sector,16,2018,0.0815,0.66
+Sector underweight in S&P 500,Sector,16,2019,-0.039,0.68
+Sector underweight in S&P 500,Sector,16,2020,-0.1021,1.23
+Sector underweight in S&P 500,Sector,16,2021,-0.0576,0.31
+Sector underweight in S&P 500,Sector,16,2022,-0.0849,0.11
+Sector underweight in S&P 500,Sector,16,2023,-0.0659,0.0
+Sector underweight in S&P 500,Sector,16,2024,-0.043,0.0
+Sector underweight in S&P 500,Sector,16,2025,-0.1281,0.49
+Sector underweight in S&P 500,Sector,16,2026,-0.0654,0.62

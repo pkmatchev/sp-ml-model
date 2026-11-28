@@ -1,0 +1,601 @@
+<meta name="dash-one-writer">
+<style>
+  .bt { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .bt h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .bt h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .bt p { margin: 0; max-width: 68ch; line-height: 1.5; }
+  .bt .lede { font-size: var(--cds-font-size-body); }
+  .bt .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .bt .num { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+  .bt section { display: flex; flex-direction: column; gap: var(--cds-gap-md); min-width: 0; }
+  .bt .bar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; justify-content: space-between; }
+  .bt .chart { position: relative; width: 100%; min-height: 300px; }
+  .bt .chart.short { min-height: 200px; }
+  .bt .chart svg { display: block; overflow: visible; }
+  .bt .chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .bt .chart .lab { fill: var(--color-fg); }
+  .bt .chart .grid line { stroke: var(--cds-chart-grid); }
+  .bt .chart .axis path, .bt .chart .axis line { stroke: var(--cds-chart-axis); }
+  .bt .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .bt .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .bt .sw { width: 12px; height: 3px; border-radius: 2px; display: inline-block; }
+  .bt .sw.dot { width: 9px; height: 9px; border-radius: 50%; }
+  .bt .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); line-height: 1.45; white-space: nowrap; z-index: 2; color: var(--color-fg); }
+  .bt .tip .t { font-weight: var(--cds-font-weight-medium); margin-bottom: 2px; }
+  .bt .tip .r { display: flex; gap: 10px; justify-content: space-between; font-variant-numeric: tabular-nums; }
+  .bt .tip .r span:first-child { color: var(--cds-text-secondary); }
+  .bt .tablewrap { overflow-x: auto; }
+  .bt table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .bt th, .bt td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .bt th:first-child, .bt td:first-child { text-align: left; }
+  .bt th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .bt td.good { color: var(--color-ok); }
+  .bt td.badv { color: var(--color-bad); }
+  .bt details { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); }
+  .bt summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .bt ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; max-width: 68ch; line-height: 1.5; }
+</style>
+
+<div class="bt" data-read lang="en">
+  <header id="top" style="display:flex;flex-direction:column;gap:var(--cds-gap-sm)">
+    <h1>S&amp;P 500 candidate strategy backtest</h1>
+    <p class="lede">Holding the model's top 7 candidates for S&amp;P 500 addition, equally weighted, returned <span class="num" data-draw="t7" data-source="summary" data-field="cagr" data-where="strategy=top7_eq">—</span>% a year from January 2014 to November 2026, against <span class="num" data-draw="spy" data-source="summary" data-field="cagr" data-where="strategy=SPY">—</span>% for the S&amp;P 500 and <span class="num" data-draw="pool" data-source="summary" data-field="cagr" data-where="strategy=pool_eq">—</span>% for all eligible candidates. It beat the S&amp;P 500 in <span class="num" data-draw="beat7" data-source="beats" data-field="years_beat" data-where="strategy=top7_eq">—</span> of <span class="num" data-draw="yrs" data-source="beats" data-field="years" data-where="strategy=top7_eq">—</span> calendar years, with more risk: volatility of <span class="num" data-draw="t7vol" data-source="summary" data-field="vol" data-where="strategy=top7_eq">—</span>% against <span class="num" data-draw="spyvol" data-source="summary" data-field="vol" data-where="strategy=SPY">—</span>%.</p>
+    <p class="muted">Walk-forward: each year's picks come from a model trained only on earlier years. Rebalanced at each new prediction (84 times), 10 basis points cost per trade side, dividends included, no taxes.</p>
+  </header>
+
+  <section id="yearly">
+    <div class="bar">
+      <h2>Return each calendar year</h2>
+      <select class="dash-select" id="yearly-pick" aria-label="Strategy to compare">
+        <option value="top7_eq">Top 7, equal weight</option>
+        <option value="top5_eq">Top 5, equal weight</option>
+        <option value="top10_eq">Top 10, equal weight</option>
+      </select>
+    </div>
+    <div class="legend"><span><i class="sw" data-draw="sw-strat"></i>Model strategy</span><span><i class="sw" data-draw="sw-spy"></i>S&amp;P 500 (SPY)</span></div>
+    <div class="chart" id="yearly-chart" data-draw="yearly" data-source="yearly"></div>
+    <div class="tablewrap">
+      <table id="yearly-table" data-source="yearly" data-row-key="year">
+        <thead><tr><th data-field="year">Year</th><th data-field="SPY">S&amp;P 500</th><th data-field="top5_eq">Top 5</th><th data-field="top7_eq">Top 7</th><th data-field="top10_eq">Top 10</th><th data-field="pool_eq">All candidates</th><th data-field="MDY">MidCap 400</th></tr></thead>
+        <tbody data-draw="yearly-rows"></tbody>
+      </table>
+    </div>
+    <p class="muted">Returns in %. Green: beat the S&amp;P 500 that year. 2026 runs to November 17.</p>
+  </section>
+
+  <section id="growth">
+    <div class="bar">
+      <h2>Growth of $1</h2>
+      <select class="dash-select" id="growth-view" aria-label="Lines to compare">
+        <option value="count">By number of candidates held</option>
+        <option value="weight">By weighting (top 10)</option>
+      </select>
+    </div>
+    <div class="legend" data-draw="growth-legend"></div>
+    <div class="chart" id="growth-chart" data-draw="growth" data-source="growth"></div>
+    <h2 id="drawdown-title">Drop from previous peak</h2>
+    <div class="chart short" id="drawdown-chart" data-draw="drawdown" data-source="growth"></div>
+    <p class="muted">Log scale, so equal vertical distances are equal percentage gains. Weekly values.</p>
+  </section>
+
+  <section id="risk">
+    <h2>Return against volatility</h2>
+    <p>Each dot is one portfolio. Up is more return per year, right is more volatility. The numbers on the dots are how many candidates it holds.</p>
+    <div class="legend"><span><i class="sw dot" data-draw="sw-eq"></i>Equal weight</span><span><i class="sw dot" data-draw="sw-prob"></i>Weighted by probability</span><span><i class="sw dot" data-draw="sw-mcap"></i>Weighted by market cap</span><span><i class="sw dot" data-draw="sw-bench"></i>Benchmarks</span></div>
+    <div class="chart" id="risk-chart" data-draw="risk" data-source="summary"></div>
+  </section>
+
+  <section id="byk">
+    <div class="bar">
+      <h2>Performance by number of candidates held</h2>
+      <select class="dash-select" id="byk-metric" aria-label="Measure">
+        <option value="cagr">Annual return (%)</option>
+        <option value="sharpe">Sharpe ratio (return per unit of risk)</option>
+        <option value="max_drawdown">Worst drop (%)</option>
+        <option value="xs_vs_pool_ann">Extra return over all candidates (% a year)</option>
+        <option value="vol">Volatility (% a year)</option>
+      </select>
+    </div>
+    <div class="legend"><span><i class="sw" data-draw="sw-eq2"></i>Equal weight</span><span><i class="sw" data-draw="sw-prob2"></i>Weighted by probability</span><span><i class="sw" data-draw="sw-mcap2"></i>Weighted by market cap</span><span><i class="sw" data-draw="sw-ref"></i>S&amp;P 500 and all candidates</span></div>
+    <div class="chart" id="byk-chart" data-draw="byk" data-source="summary"></div>
+    <p>Equal weight is the steadiest choice. Weighting by probability piles money into the top one or two names and does worse. Weighting by market cap earns a little more at 7 to 10 names, but with deeper drops.</p>
+  </section>
+
+  <section id="factors">
+    <div class="bar">
+      <h2>What the model weighted, by training year</h2>
+      <select class="dash-select" id="factors-model" aria-label="Model">
+        <option value="logit_coef">Choice model: weight per input</option>
+        <option value="gbt_share">Tree model: share of importance (%)</option>
+      </select>
+    </div>
+    <p class="muted" data-draw="factors-note"></p>
+    <div class="legend" data-draw="factors-legend"></div>
+    <div class="chart" id="factors-chart" data-draw="factors" data-source="factors"></div>
+    <p>Size relative to the other candidates mattered most every year. Total market cap only becomes its own input from 2020, once separate share counts exist in the training data, and it took weight straight away. Failing the profitability rule grew from a weak to a strong negative as more cases entered training, and time in the MidCap 400 turned negative: long-time members are less likely to be promoted.</p>
+  </section>
+
+  <section id="all">
+    <h2>Every portfolio tested</h2>
+    <div class="tablewrap">
+      <table id="all-table" data-source="summary" data-row-key="strategy">
+        <thead><tr><th data-field="label">Portfolio</th><th data-field="cagr">Return / yr</th><th data-field="vol">Volatility</th><th data-field="sharpe">Sharpe</th><th data-field="max_drawdown">Worst drop</th><th data-field="xs_vs_pool_ann">Extra vs all candidates</th><th data-field="coverage">Priced</th></tr></thead>
+        <tbody data-draw="all-rows"></tbody>
+      </table>
+    </div>
+    <p class="muted">All figures in %, except Sharpe. Priced: share of picks with a price series (the rest are mostly companies later taken over).</p>
+  </section>
+
+  <details id="notes">
+    <summary>How the backtest works and what to keep in mind</summary>
+    <ul>
+      <li>Buys happen on the first trading day after the holdings snapshot the model used, so the model never sees a price move that happens after a purchase.</li>
+      <li>Around each individual addition there was no reliable jump to collect. The gain comes from always holding the kind of company S&amp;P adds: large, growing and profitable.</li>
+      <li>Compare against "All candidates" rather than the MidCap 400: prices come from Yahoo Finance, which lacks many delisted companies, and that flatters any basket of these stocks by about 1% a year. Pricing the missing names from Vanguard's reported holdings did not lower the result.</li>
+      <li>Factor weights: the two size-rank inputs are flipped so that a positive weight means larger companies are favoured. "MidCap 400 member" reads negative only because it works together with "Size rank within MidCap 400": a top-ranked member gains, a low-ranked one loses. Before 2019 total market cap could not be measured apart from the float estimate, so the two market-cap inputs carry the same weight until 2020.</li>
+      <li>2020 alone added about 70 points over the S&amp;P 500, so one year carries much of the total.</li>
+      <li>Over the whole period the extra return of top 7 and top 10 over all candidates has a 95% range of about +1% to +17% a year.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+  dash.calc('beats', {
+    inputs: ['yearly'],
+    title: 'Years beating the S&P 500',
+    description: 'Number of calendar years in which each strategy returned more than SPY.',
+    fn: (yearly) => ['top5_eq', 'top7_eq', 'top10_eq'].map((s) => ({
+      strategy: s,
+      years_beat: yearly.filter((r) => +r[s] > +r.SPY).length,
+      years: yearly.length,
+    })),
+  });
+
+  window.BT = (() => {
+    const C = () => dash.colors;
+    const col = (i) => C()[i % C().length];
+    const muted = 'var(--cds-chart-muted)';
+    const weightColor = { equal: () => col(0), probability: () => col(2), 'market cap': () => col(3), benchmark: () => muted };
+    function status(el, ids) {
+      for (const id of ids) {
+        const d = dash.data(id);
+        if (d.status === 'ok') continue;
+        el.replaceChildren();
+        if (d.status === 'error') { el.textContent = 'Failed to load'; el.classList.remove('dash-skeleton'); }
+        else if (d.status === 'loading') el.classList.add('dash-skeleton');
+        return false;
+      }
+      el.classList.remove('dash-skeleton');
+      return true;
+    }
+    function tip(el) {
+      let t = el.querySelector(':scope > .tip');
+      if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.appendChild(t); }
+      return {
+        show(title, rows, x, y) {
+          t.replaceChildren();
+          const h = document.createElement('div'); h.className = 't'; h.textContent = title; t.appendChild(h);
+          for (const [k, v, c] of rows) {
+            const r = document.createElement('div'); r.className = 'r';
+            const a = document.createElement('span'); a.textContent = k;
+            if (c) { const s = document.createElement('i'); s.className = 'sw'; s.style.background = c; s.style.marginRight = '6px'; a.prepend(s); }
+            const b = document.createElement('span'); b.textContent = v;
+            r.append(a, b); t.appendChild(r);
+          }
+          t.hidden = false;
+          const w = el.clientWidth, tw = t.offsetWidth, th = t.offsetHeight;
+          let left = x + 14; if (left + tw > w) left = Math.max(0, x - tw - 14);
+          let top = y - th - 8; if (top < 0) top = y + 14;
+          t.style.left = left + 'px'; t.style.top = top + 'px';
+        },
+        hide() { t.hidden = true; },
+      };
+    }
+    function textWidth(svg, strings) {
+      const g = svg.append('g').attr('opacity', 0);
+      let m = 0;
+      for (const s of strings) { const n = g.append('text').text(s).node(); m = Math.max(m, n.getComputedTextLength()); }
+      g.remove();
+      return m;
+    }
+    function spread(items, minGap, lo, hi) {   // push end labels apart vertically
+      items.sort((a, b) => a.y - b.y);
+      for (let i = 1; i < items.length; i++) if (items[i].y - items[i - 1].y < minGap) items[i].y = items[i - 1].y + minGap;
+      const over = items.length ? items[items.length - 1].y - hi : 0;
+      if (over > 0) for (const it of items) it.y -= over;
+      for (let i = items.length - 2; i >= 0; i--) if (items[i + 1].y - items[i].y < minGap) items[i].y = items[i + 1].y - minGap;
+      for (const it of items) it.y = Math.max(lo, it.y);
+      return items;
+    }
+    const pct = (v, d = 1) => (v > 0 ? '+' : '') + d3.format(`.${d}f`)(v) + '%';
+    return { col, muted, weightColor, status, tip, textWidth, spread, pct };
+  })();
+</script>
+
+<script>
+  // headline numbers
+  const one = (name, id, field, where, digits) => dash.draw(name, (el) => {
+    const d = dash.data(id);
+    if (d.status !== 'ok' || !d.data) { el.textContent = '—'; return; }
+    const r = d.data.find((x) => x.strategy === where);
+    el.textContent = r ? d3.format(`.${digits}f`)(+r[field]) : '—';
+  });
+  one('t7', 'summary', 'cagr', 'top7_eq', 1);
+  one('spy', 'summary', 'cagr', 'SPY', 1);
+  one('pool', 'summary', 'cagr', 'pool_eq', 1);
+  one('t7vol', 'summary', 'vol', 'top7_eq', 1);
+  one('spyvol', 'summary', 'vol', 'SPY', 1);
+  one('beat7', 'beats', 'years_beat', 'top7_eq', 0);
+  one('yrs', 'beats', 'years', 'top7_eq', 0);
+
+  // legend swatches
+  const sw = (name, fn) => dash.draw(name, (el) => { el.style.background = fn(); });
+  sw('sw-strat', () => BT.col(0));
+  sw('sw-spy', () => BT.col(1));
+  sw('sw-eq', () => BT.weightColor.equal());
+  sw('sw-prob', () => BT.weightColor.probability());
+  sw('sw-mcap', () => BT.weightColor['market cap']());
+  sw('sw-bench', () => BT.muted);
+  sw('sw-eq2', () => BT.weightColor.equal());
+  sw('sw-prob2', () => BT.weightColor.probability());
+  sw('sw-mcap2', () => BT.weightColor['market cap']());
+  sw('sw-ref', () => BT.muted);
+</script>
+
+<script>
+  // ---------------- yearly bars + table
+  (() => {
+    const pick = document.querySelector('#yearly-pick');
+    if (pick) pick.addEventListener('change', () => dash.draw('yearly'));
+    const names = { top5_eq: 'Top 5', top7_eq: 'Top 7', top10_eq: 'Top 10' };
+
+    dash.draw('yearly', (el) => {
+      if (!BT.status(el, ['yearly'])) return;
+      const rows = dash.data('yearly').data;
+      const strat = (document.querySelector('#yearly-pick') || {}).value || 'top7_eq';
+      el.replaceChildren();
+      const W = el.clientWidth, H = 300;
+      const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+        .attr('role', 'img').attr('aria-label', `Calendar-year returns of ${names[strat]} and the S&P 500, 2014 to 2026`);
+      const vals = rows.flatMap((r) => [+r.SPY, +r[strat]]);
+      const y = d3.scaleLinear().domain([Math.min(0, d3.min(vals)), d3.max(vals)]).nice().range([H - 26, 12]);
+      const ticks = y.ticks(6);
+      const left = BT.textWidth(svg, ticks.map((t) => t + '%')) + 10;
+      const x = d3.scaleBand().domain(rows.map((r) => r.year)).range([left, W - 4]).padding(0.25);
+      const xi = d3.scaleBand().domain(['s', 'm']).range([0, x.bandwidth()]).padding(0.08);
+      svg.append('g').attr('class', 'grid').selectAll('line').data(ticks).join('line')
+        .attr('x1', left).attr('x2', W - 4).attr('y1', y).attr('y2', y);
+      svg.append('g').selectAll('text').data(ticks).join('text').attr('x', left - 8).attr('y', (t) => y(t) + 4).attr('text-anchor', 'end').text((t) => t + '%');
+      svg.append('line').attr('x1', left).attr('x2', W - 4).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+      const every = W < 520 ? 2 : 1;
+      svg.append('g').selectAll('text').data(rows.filter((_, i) => i % every === 0)).join('text')
+        .attr('x', (r) => x(r.year) + x.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text((r) => r.year === '2026' ? '2026*' : r.year);
+      const g = svg.append('g');
+      const bars = [];
+      for (const r of rows) {
+        for (const [k, field, c] of [['s', 'SPY', BT.col(1)], ['m', strat, BT.col(0)]]) {
+          const v = +r[field];
+          bars.push(g.append('rect').attr('x', x(r.year) + xi(k)).attr('width', xi.bandwidth())
+            .attr('y', Math.min(y(v), y(0))).attr('height', Math.abs(y(v) - y(0))).attr('rx', 1.5).style('fill', c));
+        }
+      }
+      if (W >= 640) {
+        g.selectAll('text.v').data(rows).join('text').attr('class', 'v lab')
+          .attr('x', (r) => x(r.year) + xi('m') + xi.bandwidth() / 2)
+          .attr('y', (r) => +r[strat] >= 0 ? y(+r[strat]) - 4 : y(+r[strat]) + 12)
+          .attr('text-anchor', 'middle').style('font-size', '10px').text((r) => d3.format('.0f')(+r[strat]));
+      }
+      const t = BT.tip(el);
+      svg.append('g').selectAll('rect').data(rows).join('rect')
+        .attr('x', (r) => x(r.year) - x.step() * x.padding() / 2).attr('width', x.step()).attr('y', 0).attr('height', H)
+        .style('fill', 'transparent')
+        .on('pointermove', (ev, r) => {
+          const [mx, my] = d3.pointer(ev, el);
+          const diff = +r[strat] - +r.SPY;
+          t.show(r.year === '2026' ? '2026 (to Nov 17)' : r.year, [
+            [names[strat], BT.pct(+r[strat]), BT.col(0)], ['S&P 500', BT.pct(+r.SPY), BT.col(1)], ['Difference', (diff > 0 ? '+' : '') + d3.format('.1f')(diff) + ' pts'],
+          ], mx, my);
+        })
+        .on('pointerleave', () => t.hide());
+    });
+
+    dash.draw('yearly-rows', (tb) => {
+      const d = dash.data('yearly');
+      if (d.status !== 'ok') { tb.replaceChildren(); return; }
+      const cols = ['year', 'SPY', 'top5_eq', 'top7_eq', 'top10_eq', 'pool_eq', 'MDY'];
+      d3.select(tb).selectAll('tr').data(d.data, (r) => r.year).join('tr').each(function (r) {
+        d3.select(this).selectAll('td').data(cols).join('td')
+          .attr('class', (c) => ['top5_eq', 'top7_eq', 'top10_eq'].includes(c) ? (+r[c] > +r.SPY ? 'good' : '') : '')
+          .text((c) => c === 'year' ? r.year : d3.format('.1f')(+r[c]));
+      });
+    });
+  })();
+</script>
+
+<script>
+  // ---------------- growth of $1 and drawdowns
+  (() => {
+    const view = document.querySelector('#growth-view');
+    if (view) view.addEventListener('change', () => { dash.draw('growth'); dash.draw('drawdown'); dash.draw('growth-legend'); });
+    const series = () => {
+      const v = (document.querySelector('#growth-view') || {}).value || 'count';
+      const base = [
+        { key: 'SPY', name: 'S&P 500', color: BT.col(1), dash: null },
+        { key: 'pool_eq', name: 'All candidates', color: BT.muted, dash: '4 3' },
+      ];
+      if (v === 'count') return [
+        { key: 'top3_eq', name: 'Top 3', color: BT.col(5) },
+        { key: 'top5_eq', name: 'Top 5', color: BT.col(2) },
+        { key: 'top7_eq', name: 'Top 7', color: BT.col(0) },
+        { key: 'top10_eq', name: 'Top 10', color: BT.col(3) },
+        { key: 'top20_eq', name: 'Top 20', color: BT.col(4) },
+        ...base];
+      return [
+        { key: 'top10_eq', name: 'Top 10 equal', color: BT.weightColor.equal() },
+        { key: 'top10_prob', name: 'Top 10 by probability', color: BT.weightColor.probability() },
+        { key: 'top10_mcap', name: 'Top 10 by market cap', color: BT.weightColor['market cap']() },
+        ...base];
+    };
+    const parse = d3.utcParse('%Y-%m-%d');
+    const fmtDate = d3.utcFormat('%b %-d, %Y');
+
+    dash.draw('growth-legend', (el) => {
+      el.replaceChildren();
+      for (const s of series()) {
+        const sp = document.createElement('span');
+        const i = document.createElement('i'); i.className = 'sw'; i.style.background = s.color;
+        sp.append(i, document.createTextNode(s.name)); el.appendChild(sp);
+      }
+    });
+
+    function lineChart(el, { H, field, yScale, fmtTick, fmtVal, label, ticksFn, endLabels }) {
+      if (!BT.status(el, ['growth'])) return;
+      const rows = dash.data('growth').data.map((r) => ({ ...r, d: parse(r.date) }));
+      const S = series();
+      el.replaceChildren();
+      const W = el.clientWidth;
+      const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+        .attr('role', 'img').attr('aria-label', label);
+      const vals = rows.flatMap((r) => S.map((s) => +r[field(s)]));
+      const y = yScale(d3.extent(vals)).range([H - 24, 10]);
+      const ticks = ticksFn(y);
+      const left = BT.textWidth(svg, ticks.map(fmtTick)) + 10;
+      const last = rows[rows.length - 1];
+      const ends = S.map((s) => ({ s, text: `${s.name} ${fmtVal(+last[field(s)])}` }));
+      const right = endLabels && W >= 560 ? BT.textWidth(svg, ends.map((e) => e.text)) + 12 : 8;
+      const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.d)).range([left, W - right]);
+      svg.append('g').attr('class', 'grid').selectAll('line').data(ticks).join('line').attr('x1', left).attr('x2', W - right).attr('y1', y).attr('y2', y);
+      svg.append('g').selectAll('text').data(ticks).join('text').attr('x', left - 8).attr('y', (t) => y(t) + 4).attr('text-anchor', 'end').text(fmtTick);
+      const xt = x.ticks(W < 520 ? 4 : 8);
+      svg.append('g').selectAll('text').data(xt).join('text').attr('x', x).attr('y', H - 6).attr('text-anchor', 'middle').text(d3.utcFormat('%Y'));
+      const ln = d3.line().x((r) => x(r.d)).y((r) => y(+r.v));
+      for (const s of [...S].reverse()) {
+        svg.append('path').datum(rows.map((r) => ({ d: r.d, v: r[field(s)] })))
+          .attr('d', ln).style('fill', 'none').style('stroke', s.color).style('stroke-width', s.key === 'top7_eq' || s.key === 'top10_eq' ? 2.2 : 1.5)
+          .style('stroke-dasharray', s.dash || null);
+      }
+      if (endLabels && W >= 560) {
+        const items = BT.spread(ends.map((e) => ({ ...e, y: y(+last[field(e.s)]) + 4 })), 13, 10, H - 24);
+        svg.append('g').selectAll('text').data(items).join('text').attr('class', 'lab')
+          .attr('x', W - right + 6).attr('y', (e) => e.y).style('fill', (e) => e.s.color === BT.muted ? 'var(--cds-text-secondary)' : e.s.color).text((e) => e.text);
+      }
+      const t = BT.tip(el);
+      const rule = svg.append('line').attr('y1', 10).attr('y2', H - 24).style('stroke', 'var(--cds-chart-reference)').attr('opacity', 0);
+      const bis = d3.bisector((r) => r.d).center;
+      svg.append('rect').attr('x', left).attr('width', W - right - left).attr('y', 0).attr('height', H).style('fill', 'transparent')
+        .on('pointermove', (ev) => {
+          const [mx, my] = d3.pointer(ev, el);
+          const r = rows[bis(rows, x.invert(mx))];
+          rule.attr('x1', x(r.d)).attr('x2', x(r.d)).attr('opacity', 1);
+          const list = S.map((s) => [s.name, fmtVal(+r[field(s)]), s.color]).sort((a, b) => parseFloat(b[1].replace(/[^0-9.\-]/g, '')) - parseFloat(a[1].replace(/[^0-9.\-]/g, '')));
+          t.show(fmtDate(r.d), list, mx, my);
+        })
+        .on('pointerleave', () => { t.hide(); rule.attr('opacity', 0); });
+    }
+
+    dash.draw('growth', (el) => lineChart(el, {
+      H: 340, field: (s) => s.key,
+      yScale: (ext) => d3.scaleLog().domain([Math.min(0.8, ext[0]), ext[1] * 1.05]),
+      ticksFn: (y) => [0.75, 1, 1.5, 2, 3, 5, 7, 10, 15].filter((t) => t >= y.domain()[0] && t <= y.domain()[1]),
+      fmtTick: (t) => '$' + t, fmtVal: (v) => '$' + d3.format('.2f')(v), endLabels: true,
+      label: 'Growth of one dollar invested in January 2014, by strategy, on a log scale',
+    }));
+
+    dash.draw('drawdown', (el) => lineChart(el, {
+      H: 200, field: (s) => s.key + '_dd',
+      yScale: (ext) => d3.scaleLinear().domain([ext[0], 0]).nice(),
+      ticksFn: (y) => y.ticks(4),
+      fmtTick: (t) => t + '%', fmtVal: (v) => d3.format('.1f')(v) + '%', endLabels: false,
+      label: 'Percentage drop from the previous peak for each strategy',
+    }));
+  })();
+</script>
+
+<script>
+  // ---------------- return vs volatility scatter
+  dash.draw('risk', (el) => {
+    if (!BT.status(el, ['summary'])) return;
+    const rows = dash.data('summary').data.map((r) => ({ ...r, cagr: +r.cagr, vol: +r.vol }));
+    el.replaceChildren();
+    const W = el.clientWidth, H = 380;
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+      .attr('role', 'img').attr('aria-label', 'Annual return against volatility for every portfolio and benchmark');
+    const y = d3.scaleLinear().domain([d3.min(rows, (r) => r.cagr) - 1.5, d3.max(rows, (r) => r.cagr) + 1.5]).nice().range([H - 40, 12]);
+    const yt = y.ticks(6);
+    const left = BT.textWidth(svg, yt.map((t) => t + '%')) + 12;
+    const x = d3.scaleLinear().domain([d3.min(rows, (r) => r.vol) - 2, d3.max(rows, (r) => r.vol) + 2]).nice().range([left, W - 12]);
+    const xt = x.ticks(W < 520 ? 4 : 7);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(yt).join('line').attr('x1', left).attr('x2', W - 12).attr('y1', y).attr('y2', y);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(xt).join('line').attr('y1', 12).attr('y2', H - 40).attr('x1', x).attr('x2', x);
+    svg.append('g').selectAll('text').data(yt).join('text').attr('x', left - 8).attr('y', (t) => y(t) + 4).attr('text-anchor', 'end').text((t) => t + '%');
+    svg.append('g').selectAll('text').data(xt).join('text').attr('x', x).attr('y', H - 22).attr('text-anchor', 'middle').text((t) => t + '%');
+    svg.append('text').attr('x', (left + W - 12) / 2).attr('y', H - 4).attr('text-anchor', 'middle').text('Volatility (% a year)');
+    svg.append('text').attr('x', left + 4).attr('y', 10).text('Return per year');
+    const t = BT.tip(el);
+    const order = { benchmark: 0, 'market cap': 1, probability: 2, equal: 3 };
+    const pts = rows.slice().sort((a, b) => order[a.weighting] - order[b.weighting]);
+    const r = W < 520 ? 7 : 9;
+    const g = svg.append('g').selectAll('g').data(pts).join('g').attr('transform', (d) => `translate(${x(d.vol)},${y(d.cagr)})`);
+    g.append('circle').attr('r', (d) => d.held ? r : 5).style('fill', (d) => d.held ? BT.weightColor[d.weighting]() : 'var(--color-bg)')
+      .style('stroke', (d) => d.held ? 'var(--color-bg)' : 'var(--color-fg-muted)').style('stroke-width', 1.5);
+    // labels: placed greedily so none overlap; equal-weight numbers and benchmark names first
+    const boxes = [];
+    const hit = (b) => boxes.some((o) => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
+    const prio = { benchmark: 0, equal: 1, 'market cap': 2, probability: 3 };
+    const lab = svg.append('g');
+    for (const d of rows.slice().sort((a, b) => prio[a.weighting] - prio[b.weighting])) {
+      const cx = x(d.vol), cy = y(d.cagr);
+      if (d.held) {
+        const w = BT.textWidth(svg, [d.held]);
+        const b = { x0: cx - w / 2 - 1, x1: cx + w / 2 + 1, y0: cy - 5, y1: cy + 5 };
+        if (hit(b)) continue;
+        boxes.push(b);
+        lab.append('text').attr('x', cx).attr('y', cy + 3.5).attr('text-anchor', 'middle').style('font-size', '9px')
+          .style('fill', 'var(--color-bg)').style('font-weight', 600).style('pointer-events', 'none').text(d.held);
+      } else {
+        const w = BT.textWidth(svg, [d.label]);
+        const tries = [[8, 4, 'start'], [-8, 4, 'end'], [0, -9, 'middle'], [0, 16, 'middle']];
+        for (const [dx, dy, anchor] of tries) {
+          const x0 = anchor === 'start' ? cx + dx : anchor === 'end' ? cx + dx - w : cx - w / 2;
+          const b = { x0, x1: x0 + w, y0: cy + dy - 10, y1: cy + dy + 2 };
+          if (hit(b) || b.x0 < left || b.x1 > W) continue;
+          boxes.push(b);
+          lab.append('text').attr('class', 'lab').attr('x', cx + dx).attr('y', cy + dy).attr('text-anchor', anchor).text(d.label);
+          break;
+        }
+      }
+    }
+    g.on('pointermove', (ev, d) => {
+      const [mx, my] = d3.pointer(ev, el);
+      t.show(d.label, [['Return per year', d.cagr.toFixed(1) + '%'], ['Volatility', d.vol.toFixed(1) + '%'], ['Sharpe', (+d.sharpe).toFixed(2)], ['Worst drop', (+d.max_drawdown).toFixed(1) + '%']], mx, my);
+    }).on('pointerleave', () => t.hide());
+  });
+</script>
+
+<script>
+  // ---------------- by number held
+  (() => {
+    const sel = document.querySelector('#byk-metric');
+    if (sel) sel.addEventListener('change', () => dash.draw('byk'));
+    dash.draw('byk', (el) => {
+      if (!BT.status(el, ['summary'])) return;
+      const metric = (document.querySelector('#byk-metric') || {}).value || 'cagr';
+      const isPct = metric !== 'sharpe';
+      const fmt = (v) => isPct ? d3.format('.1f')(v) + '%' : d3.format('.2f')(v);
+      const rows = dash.data('summary').data;
+      const groups = ['equal', 'probability', 'market cap'].map((w) => ({
+        w, pts: rows.filter((r) => r.weighting === w && r.held).map((r) => ({ k: +r.held, v: +r[metric], label: r.label })).sort((a, b) => a.k - b.k),
+      }));
+      const refs = rows.filter((r) => ['SPY', 'pool_eq'].includes(r.strategy) && r[metric] !== '').map((r) => ({ name: r.strategy === 'SPY' ? 'S&P 500' : 'All candidates', v: +r[metric] }));
+      el.replaceChildren();
+      const W = el.clientWidth, H = 320;
+      const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+        .attr('role', 'img').attr('aria-label', 'Performance measure by number of candidates held, for each weighting');
+      const all = [...groups.flatMap((g) => g.pts.map((p) => p.v)), ...refs.map((r) => r.v)];
+      const y = d3.scaleLinear().domain(d3.extent(all)).nice().range([H - 40, 12]);
+      const yt = y.ticks(6);
+      const left = BT.textWidth(svg, yt.map(fmt)) + 12;
+      const right = W >= 560 ? BT.textWidth(svg, refs.map((r) => `${r.name} ${fmt(r.v)}`)) + 12 : 10;
+      const ks = [1, 2, 3, 5, 7, 10, 15, 20];
+      const x = d3.scalePoint().domain(ks).range([left + 10, W - right - 10]);
+      svg.append('g').attr('class', 'grid').selectAll('line').data(yt).join('line').attr('x1', left).attr('x2', W - right).attr('y1', y).attr('y2', y);
+      svg.append('g').selectAll('text').data(yt).join('text').attr('x', left - 8).attr('y', (t) => y(t) + 4).attr('text-anchor', 'end').text(fmt);
+      svg.append('g').selectAll('text').data(ks).join('text').attr('x', x).attr('y', H - 22).attr('text-anchor', 'middle').text((k) => k);
+      svg.append('text').attr('x', (left + W - right) / 2).attr('y', H - 4).attr('text-anchor', 'middle').text('Number of candidates held');
+      for (const r of refs) {
+        svg.append('line').attr('x1', left).attr('x2', W - right).attr('y1', y(r.v)).attr('y2', y(r.v))
+          .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+        if (W >= 560) svg.append('text').attr('x', W - right + 6).attr('y', y(r.v) + 4).text(`${r.name} ${fmt(r.v)}`);
+      }
+      const ln = d3.line().x((p) => x(p.k)).y((p) => y(p.v));
+      for (const g of groups) {
+        const c = BT.weightColor[g.w]();
+        svg.append('path').datum(g.pts).attr('d', ln).style('fill', 'none').style('stroke', c).style('stroke-width', g.w === 'equal' ? 2.4 : 1.6);
+        svg.append('g').selectAll('circle').data(g.pts).join('circle').attr('cx', (p) => x(p.k)).attr('cy', (p) => y(p.v)).attr('r', 3.5)
+          .style('fill', c).style('stroke', 'var(--color-bg)');
+      }
+      const t = BT.tip(el);
+      svg.append('g').selectAll('rect').data(ks).join('rect').attr('x', (k) => x(k) - x.step() / 2).attr('width', x.step()).attr('y', 0).attr('height', H - 30)
+        .style('fill', 'transparent')
+        .on('pointermove', (ev, k) => {
+          const [mx, my] = d3.pointer(ev, el);
+          const list = groups.map((g) => { const p = g.pts.find((q) => q.k === k); return [g.w === 'equal' ? 'Equal' : g.w === 'probability' ? 'Probability' : 'Market cap', p ? fmt(p.v) : '—', BT.weightColor[g.w]()]; });
+          t.show(`Top ${k}`, [...list, ...refs.map((r) => [r.name, fmt(r.v)])], mx, my);
+        })
+        .on('pointerleave', () => t.hide());
+    });
+  })();
+</script>
+
+<script>
+  // ---------------- factor weights heatmap
+  (() => {
+    const sel = document.querySelector('#factors-model');
+    if (sel) sel.addEventListener('change', () => { dash.draw('factors'); dash.draw('factors-legend'); dash.draw('factors-note'); });
+    const mode = () => (document.querySelector('#factors-model') || {}).value || 'logit_coef';
+    const fill = (v, max, m) => {
+      const a = Math.min(1, Math.abs(v) / max);
+      const c = m === 'gbt_share' ? BT.col(0) : (v >= 0 ? BT.col(0) : BT.col(1));
+      return `color-mix(in oklab, ${c} ${Math.round(a * 100)}%, var(--color-bg))`;
+    };
+    dash.draw('factors-note', (el) => {
+      el.textContent = mode() === 'gbt_share'
+        ? "Each column is the tree model (XGBoost) used to pick that year's candidates: the share of its total gain from each input. Trained only on additions before that year (204 in 2014, 398 in 2026), recent years counting more."
+        : "Each column is the choice model (conditional logit) used to pick that year's candidates: the change in log-odds of being added for a one-standard-deviation rise in the input, other inputs held fixed. Trained only on additions before that year (204 in 2014, 398 in 2026), recent years counting more.";
+    });
+    dash.draw('factors-legend', (el) => {
+      el.replaceChildren();
+      const items = mode() === 'gbt_share' ? [['More important', BT.col(0)]] : [['Raises the chance of being added', BT.col(0)], ['Lowers it', BT.col(1)]];
+      for (const [t, c] of items) { const s = document.createElement('span'); const i = document.createElement('i'); i.className = 'sw dot'; i.style.background = c; s.append(i, t); el.appendChild(s); }
+    });
+    dash.draw('factors', (el) => {
+      if (!BT.status(el, ['factors'])) return;
+      const m = mode();
+      const rows = dash.data('factors').data.map((r) => ({ ...r, year: +r.year, order: +r.order, v: +r[m] }));
+      const facs = d3.groups(rows, (r) => r.factor).sort((a, b) => a[1][0].order - b[1][0].order).map(([f, rs]) => ({ f, group: rs[0].group, rs }));
+      const years = [...new Set(rows.map((r) => r.year))].sort();
+      const max = d3.max(rows, (r) => Math.abs(r.v));
+      el.replaceChildren();
+      const W = el.clientWidth, small = W < 640;
+      const rowH = small ? 22 : 24, top = 18;
+      const H = top + facs.length * rowH + 4;
+      const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+        .attr('role', 'img').attr('aria-label', 'Heatmap of the weight each input carried in the model for each test year, 2014 to 2026');
+      const left = Math.min(BT.textWidth(svg, facs.map((d) => d.f)) + 10, W * 0.45);
+      const x = d3.scaleBand().domain(years).range([left, W]).paddingInner(0.06);
+      const y = d3.scaleBand().domain(facs.map((d) => d.f)).range([top, H - 4]).paddingInner(0.08);
+      const every = x.bandwidth() < 30 ? 2 : 1;
+      svg.append('g').selectAll('text').data(years.filter((_, i) => i % every === 0)).join('text')
+        .attr('x', (yv) => x(yv) + x.bandwidth() / 2).attr('y', 11).attr('text-anchor', 'middle').text((yv) => small ? "'" + String(yv).slice(2) : yv);
+      svg.append('g').selectAll('text').data(facs).join('text').attr('class', 'lab')
+        .attr('x', left - 8).attr('y', (d) => y(d.f) + y.bandwidth() / 2 + 4).attr('text-anchor', 'end').text((d) => d.f);
+      const cells = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(${x(r.year)},${y(r.factor)})`);
+      cells.append('rect').attr('width', x.bandwidth()).attr('height', y.bandwidth()).attr('rx', 2).style('fill', (r) => fill(r.v, max, m));
+      if (x.bandwidth() >= 34) {
+        cells.append('text').attr('x', x.bandwidth() / 2).attr('y', y.bandwidth() / 2 + 4).attr('text-anchor', 'middle').style('font-size', '10px')
+          .style('pointer-events', 'none').style('fill', (r) => Math.abs(r.v) / max > 0.55 ? 'var(--color-bg)' : 'var(--color-fg)')
+          .text((r) => m === 'gbt_share' ? (r.v < 0.5 ? '' : d3.format('.0f')(r.v)) : (Math.abs(r.v) < 0.005 ? '0' : d3.format('.2f')(r.v)));
+      }
+      const t = BT.tip(el);
+      cells.on('pointermove', (ev, r) => {
+        const [mx, my] = d3.pointer(ev, el);
+        const n = facs.find((d) => d.f === r.factor);
+        t.show(`${r.factor}, ${r.year}`, [['Group', n.group], [m === 'gbt_share' ? 'Share of importance' : 'Weight', m === 'gbt_share' ? d3.format('.1f')(r.v) + '%' : d3.format('+.2f')(r.v)]], mx, my);
+      }).on('pointerleave', () => t.hide());
+    });
+  })();
+</script>
+
+<script>
+  // ---------------- full table
+  dash.draw('all-rows', (tb) => {
+    const d = dash.data('summary');
+    if (d.status !== 'ok') { tb.replaceChildren(); return; }
+    const cols = ['label', 'cagr', 'vol', 'sharpe', 'max_drawdown', 'xs_vs_pool_ann', 'coverage'];
+    d3.select(tb).selectAll('tr').data(d.data, (r) => r.strategy).join('tr').attr('data-key', (r) => r.strategy).each(function (r) {
+      d3.select(this).selectAll('td').data(cols).join('td')
+        .attr('class', (c) => c === 'xs_vs_pool_ann' && r[c] !== '' ? (+r[c] > 0 ? 'good' : +r[c] < 0 ? 'badv' : '') : '')
+        .text((c) => c === 'label' ? r.label : r[c] === '' ? '—' : c === 'sharpe' ? d3.format('.2f')(+r[c]) : d3.format('.1f')(+r[c]));
+    });
+  });
+</script>

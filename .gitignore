@@ -1,0 +1,19 @@
+# environment / OS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# raw downloads: re-created by the scrapers (SEC, Wikipedia, GitHub, Ken French)
+sp500_model/data/raw/*
+!sp500_model/data/raw/prices/
+sp500_model/data/raw/prices/*
+!sp500_model/data/raw/prices/sec_company_tickers.json
+
+# Yahoo Finance prices: each user downloads their own (backtest/prices.py)
+sp500_model/data/backtest/yahoo_cache.pkl
+sp500_model/data/backtest/prices.csv.gz
+
+# frozen snapshots of past runs (kept locally only)
+sp500_model/runs/

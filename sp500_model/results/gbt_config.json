@@ -1,0 +1,18 @@
+{
+ "rounds": 79,
+ "T": 0.3381073933100094,
+ "valid_logloss": 3.594670534133911,
+ "params": {
+  "objective": "rank:pairwise",
+  "max_depth": 2,
+  "min_child_weight": 1,
+  "eta": 0.05,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "reg_lambda": 1.0,
+  "seed": 0,
+  "eval_metric": "ndcg@10"
+ },
+ "split_date": "2021-01-01",
+ "valid_start": "2019-01-01"
+}

@@ -1,0 +1,631 @@
+event_date,added,status,derived,est_mcap_bn,thr_bn,pool_size,matched_name
+2004-08-15,jpmorgan chase and,already_in_sp500_fund,True,80.80991141848128,4.0,,
+2004-08-15,reynolds american,not_in_panel,True,,,,
+2004-08-15,affiliated computer services,ok,True,,,550.0,"Affiliated Computer Services, Inc. Class A"
+2004-08-15,coach,ok,True,,,550.0,"Coach, Inc."
+2004-08-15,fisher scientific international,ok,True,,,550.0,Fisher Scientific International Inc.
+2004-08-15,genzyme general division,ok,True,,,550.0,Genzyme Corp.-General Division
+2004-08-15,goodyear tire and rubber,ok,True,,,550.0,The Goodyear Tire & Rubber Co.
+2004-08-15,green point financial,ok,True,,,550.0,Green Point Financial Corp.
+2004-08-15,qwest communications international,ok,True,,,550.0,Qwest Communications International Inc.
+2004-08-15,wellpoint health networks,ok,True,,,550.0,WellPoint Health Networks Inc. Class A
+2004-11-15,news,not_in_panel,True,,,,
+2004-11-15,officemax,not_in_panel,True,,,,
+2004-11-15,wellpoint,already_in_sp500_fund,True,16.458346991505447,4.0,,
+2004-11-15,archstone smith,ok,True,,,532.0,Archstone-Smith Trust REIT
+2004-11-15,cit,ok,True,,,532.0,CIT Group Inc.
+2004-11-15,compass bancshares,ok,True,,,532.0,Compass Bancshares Inc.
+2004-11-15,freescale semiconductor,ok,True,,,532.0,Freescale Semiconductor Inc.
+2004-11-15,l 3 communications,ok,True,,,532.0,"L-3 Communications Holdings, Inc."
+2004-11-15,laboratory of america,ok,True,,,532.0,Laboratory Corp. of America Holdings
+2004-11-15,xto energy,ok,True,,,532.0,"XTO Energy, Inc."
+2005-02-14,american international,below_pool_cut,True,0.37152875146354103,4.0,,
+2005-02-14,amsouth bancorp,below_pool_cut,True,0.5302728543615995,4.0,,
+2005-02-14,avery dennison,not_joined_by_next_report,True,6.585412072270192,4.0,,
+2005-02-14,centerpoint energy,not_joined_by_next_report,True,3.450800613243883,4.0,,
+2005-02-14,j c penney,not_in_panel,True,,,,
+2005-02-14,mercury interactive,not_joined_by_next_report,True,4.217500854900463,4.0,,
+2005-02-14,molson coors brewing,not_in_panel,True,,,,
+2005-02-14,national oilwell varco,not_joined_by_next_report,True,3.0127604209588967,4.0,,
+2005-02-14,pall,already_in_sp500_fund,True,4.912753259737131,4.0,,
+2005-02-14,sears,already_in_sp500_fund,True,10.79304013517372,4.0,,
+2005-02-14,textron,already_in_sp500_fund,True,2.7716564479811576,4.0,,
+2005-02-14,broadcom,ok,True,,,610.0,Broadcom Corp.
+2005-02-14,cendant,ok,True,,,610.0,Cendant Corp.
+2005-02-14,cvs,ok,True,,,610.0,CVS Corp.
+2005-02-14,dana,ok,True,,,610.0,Dana Corp.
+2005-02-14,janus capital,ok,True,,,610.0,Janus Capital Group Inc.
+2005-05-15,chevron,already_in_sp500_fund,True,6.551367469684109,4.0,,
+2005-05-15,hershey,already_in_sp500_fund,True,14.80663051948097,4.0,,
+2005-05-15,pmc sierra,not_in_panel,True,,,,
+2005-05-15,tyco international,not_joined_by_next_report,True,1.617085734206532,4.0,,
+2005-05-15,xl capital,below_pool_cut,True,0.4961283635221663,4.0,,
+2005-05-15,constellation brands,ok,True,,,582.0,"Constellation Brands, Inc. Class A"
+2005-08-15,apache,already_in_sp500_fund,True,11.486809741033357,4.0,,
+2005-08-15,brunswick,not_in_panel,True,,,,
+2005-08-15,cardinal health,not_joined_by_next_report,True,25.89558563336081,4.0,,
+2005-08-15,coca cola enterprises,already_in_sp500_fund,True,94.20251287042569,4.0,,
+2005-08-15,fiserv,not_in_panel,True,,,,
+2005-08-15,manor care,not_in_panel,True,,,,
+2005-08-15,mcdonald s,not_in_panel,True,,,,
+2005-08-15,metlife,not_in_panel,True,,,,
+2005-08-15,monsanto,not_in_panel,True,,,,
+2005-08-15,newell rubbermaid,not_joined_by_next_report,True,6.806374213363693,4.0,,
+2005-08-15,peoples energy,not_joined_by_next_report,True,1.727573867566624,4.0,,
+2005-08-15,sprint nextel,already_in_sp500_fund,True,36.3396719520924,4.0,,
+2005-08-15,symantec,not_in_panel,True,,,,
+2005-08-15,visteon,not_in_panel,True,,,,
+2005-08-15,coventry health care,ok,True,,,554.0,Coventry Health Care Inc.
+2005-08-15,d r horton,ok,True,,,554.0,"D. R. Horton, Inc."
+2005-08-15,murphy oil,ok,True,,,554.0,Murphy Oil Corp.
+2005-08-15,public storage,ok,True,,,554.0,"Public Storage, Inc. REIT"
+2005-08-15,tyson foods,ok,True,,,554.0,"Tyson Foods, Inc."
+2005-08-15,vornado realty,ok,True,,,554.0,Vornado Realty Trust REIT
+2005-08-15,weatherford international,ok,True,,,554.0,Weatherford International Ltd.
+2005-11-15,ameriprise financial,below_pool_cut,True,0.06833253910807323,4.0,,
+2005-11-15,genzyme,already_in_sp500_fund,True,18.356219108571008,4.0,,
+2005-11-15,amazon,ok,True,,,542.0,"Amazon.com, Inc."
+2005-11-15,e w scripps,ok,True,,,542.0,E.W. Scripps Co. Class A
+2005-11-15,genworth financial,ok,True,,,542.0,Genworth Financial Inc.
+2005-11-15,lennar,ok,True,,,542.0,Lennar Corp. Class A
+2005-11-15,patterson cos,ok,True,,,542.0,Patterson Cos
+2005-11-15,whole foods market,ok,True,,,542.0,"Whole Foods Market, Inc."
+2006-02-14,agilent technologies,already_in_sp500_fund,True,11.830585219825972,4.0,,
+2006-02-14,ca,already_in_sp500_fund,True,19.33778034789307,4.0,,
+2006-02-14,cbs,not_in_panel,True,,,,
+2006-02-14,coventry health care,not_joined_by_next_report,True,9.232946691306926,4.0,,
+2006-02-14,engelhard,not_in_panel,True,,,,
+2006-02-14,mellon financial,below_pool_cut,True,0.1586847463906211,4.0,,
+2006-02-14,meredith,not_in_panel,True,,,,
+2006-02-14,perkinelmer,not_in_panel,True,,,,
+2006-02-14,public storage,not_joined_by_next_report,True,5.6933097929399565,4.0,,
+2006-02-14,sysco,below_pool_cut,True,0.03648430457180485,4.0,,
+2006-02-14,tronox,not_in_panel,True,,,,
+2006-02-14,barr pharmaceuticals,ok,True,,,538.0,Barr Pharmaceuticals Inc.
+2006-02-14,boston properties,ok,True,,,538.0,"Boston Properties, Inc. REIT"
+2006-02-14,chesapeake energy,ok,True,,,538.0,Chesapeake Energy Corp.
+2006-02-14,dean foods,ok,True,,,538.0,Dean Foods Co.
+2006-02-14,estee lauder cos,ok,True,,,538.0,Estee Lauder Cos. Class A
+2006-02-14,google,ok,True,,,538.0,Google Inc.
+2006-02-14,harman international industries,ok,True,,,538.0,"Harman International Industries, Inc."
+2006-02-14,kimco realty,ok,True,,,538.0,Kimco Realty Corp. REIT
+2006-02-14,verisign,ok,True,,,538.0,"VeriSign, Inc."
+2006-05-15,embarq,not_in_panel,True,,,,
+2006-05-15,hess,not_in_panel,True,,,,
+2006-05-15,mcclatchy,below_pool_cut,True,0.9801489684316227,4.0,,
+2006-05-15,raytheon warrants exp 6 16 11,already_in_sp500_fund,True,20.60456047514842,4.0,,
+2006-05-15,commerce bancorp,ok,True,,,591.0,"Commerce Bancorp, Inc."
+2006-05-15,consol energy,ok,True,,,591.0,"CONSOL Energy, Inc."
+2006-05-15,juniper networks,ok,True,,,591.0,"Juniper Networks, Inc."
+2006-05-15,legg mason,ok,True,,,591.0,Legg Mason Inc.
+2006-05-15,sandisk,ok,True,,,591.0,SanDisk Corp.
+2006-08-15,avis budget,not_in_panel,True,,,,
+2006-08-15,e i du pont de nemours and,not_joined_by_next_report,True,38.30419504209212,4.0,,
+2006-08-15,realogy,not_in_panel,True,,,,
+2006-08-15,windstream,not_in_panel,True,,,,
+2006-08-15,wyndham worldwide,not_in_panel,True,,,,
+2006-08-15,chicago mercantile exchange,ok,True,,,561.0,The Chicago Mercantile Exchange
+2006-08-15,smith international,ok,True,,,561.0,"Smith International, Inc."
+2006-11-15,thermo fisher scientific,not_in_panel,True,,,,
+2006-11-15,western union,not_joined_by_next_report,True,2.524139101150933,4.0,,
+2006-11-15,cb richard ellis,ok,True,,,563.0,"CB Richard Ellis Group, Inc."
+2006-11-15,celgene,ok,True,,,563.0,Celgene Corp.
+2006-11-15,cognizant technology solutions,ok,True,,,563.0,Cognizant Technology Solutions Corp.
+2006-11-15,directv,ok,True,,,563.0,"DIRECTV Group, Inc."
+2006-11-15,fidelity national information services,ok,True,,,563.0,"Fidelity National Information Services, Inc."
+2006-11-15,iac interactivecorp,ok,True,,,563.0,IAC/InterActiveCorp
+2006-11-15,peabody energy,ok,True,,,563.0,Peabody Energy Corp.
+2006-11-15,questar,ok,True,,,563.0,Questar Corp.
+2006-11-15,terex,ok,True,,,563.0,Terex Corp.
+2007-02-14,avalonbay communities,not_joined_by_next_report,True,9.693991180244137,4.0,,
+2007-02-14,cvs caremark,already_in_sp500_fund,True,25.41493919993678,4.0,,
+2007-02-14,integrys energy,below_pool_cut,True,0.7100568845704543,4.0,,
+2007-02-14,spectra energy,already_in_sp500_fund,True,13.203797300888116,4.0,,
+2007-02-14,travelers cos,already_in_sp500_fund,True,37.141653269316755,4.0,,
+2007-02-14,unum,not_in_panel,True,,,,
+2007-02-14,abercrombie and fitch,ok,True,,,600.0,Abercrombie & Fitch Co.
+2007-02-14,agere systems,ok,True,,,600.0,Agere Systems Inc.
+2007-02-14,c h robinson worldwide,ok,True,,,600.0,C.H. Robinson Worldwide Inc.
+2007-02-14,developers diversified realty,ok,True,,,600.0,Developers Diversified Realty Corp. REIT
+2007-02-14,ensco international,ok,True,,,600.0,"ENSCO International, Inc."
+2007-02-14,host hotels and resorts,ok,True,,,600.0,Host Hotels & Resorts Inc. REIT
+2007-02-14,hudson city bancorp,ok,True,,,600.0,"Hudson City Bancorp, Inc."
+2007-02-14,kraft foods,ok,True,,,600.0,Kraft Foods Inc.
+2007-02-14,polo ralph lauren,ok,True,,,600.0,Polo Ralph Lauren Corp.
+2007-02-14,varian medical systems,ok,True,,,600.0,"Varian Medical Systems, Inc."
+2007-05-15,lsi,already_in_sp500_fund,True,4.216782212801674,4.0,,
+2007-05-15,macy s,not_in_panel,True,,,,
+2007-05-15,assurant,ok,True,,,612.0,"Assurant, Inc."
+2007-05-15,general growth properties,ok,True,,,612.0,General Growth Properties Inc. REIT
+2007-05-15,memc electronic materials,ok,True,,,612.0,"MEMC Electronic Materials, Inc."
+2007-05-15,precision castparts,ok,True,,,612.0,Precision Castparts Corp.
+2007-08-15,bank of york mellon,already_in_sp500_fund,True,31.50955009649241,5.0,,
+2007-08-15,cme,below_pool_cut,True,1.5036547923627388,5.0,,
+2007-08-15,covidien,not_in_panel,True,,,,
+2007-08-15,discover financial services,not_joined_by_next_report,True,4.0954808160406175,5.0,,
+2007-08-15,mylan,already_in_sp500_fund,True,4.4846981749530235,5.0,,
+2007-08-15,tyco electronics,below_pool_cut,True,0.046221693367774756,5.0,,
+2007-08-15,akamai technologies,ok,True,,,513.0,"Akamai Technologies, Inc."
+2007-08-15,american capital strategies,ok,True,,,513.0,"American Capital Strategies, Ltd."
+2007-08-15,expedia,ok,True,,,513.0,"Expedia, Inc."
+2007-08-15,intercontinentalexchange,ok,True,,,513.0,IntercontinentalExchange Inc.
+2007-08-15,leucadia national,ok,True,,,513.0,Leucadia National Corp.
+2007-08-15,microchip technology,ok,True,,,513.0,"Microchip Technology, Inc."
+2007-08-15,tesoro,ok,True,,,513.0,Tesoro Corp.
+2007-11-15,apple,already_in_sp500_fund,True,131.23614531508966,5.0,,
+2007-11-15,jacobs engineering,not_joined_by_next_report,True,8.916951685867215,5.0,,
+2007-11-15,teradata,not_in_panel,True,,,,
+2007-11-15,trane,not_joined_by_next_report,True,2.2807476566492375,5.0,,
+2007-11-15,american tower,ok,True,,,477.0,American Tower Corp. Class A
+2007-11-15,expeditors international of washington,ok,True,,,477.0,"Expeditors International of Washington, Inc."
+2007-11-15,gamestop,ok,True,,,477.0,GameStop Corp. Class A
+2007-11-15,manitowoc,ok,True,,,477.0,"The Manitowoc Co., Inc."
+2007-11-15,noble energy,ok,True,,,477.0,"Noble Energy, Inc."
+2007-11-15,nyse euronext,ok,True,,,477.0,NYSE Euronext
+2007-11-15,pepco,ok,True,,,477.0,"Pepco Holdings, Inc."
+2007-11-15,range resources,ok,True,,,477.0,Range Resources Corp.
+2007-11-15,titanium metals,ok,True,,,477.0,Titanium Metals Corp.
+2007-11-15,washington post,ok,True,,,477.0,Washington Post Co. Class B
+2008-02-14,netapp,not_in_panel,True,,,,
+2008-02-14,philip morris international,below_pool_cut,True,0.4420580550212068,5.0,,
+2008-02-14,toronto dominion bank,not_in_panel,True,,,,
+2008-02-14,total system services,below_pool_cut,True,1.1080235141964037,5.0,,
+2008-02-14,cameron international,ok,True,,,433.0,Cameron International Corp.
+2008-02-14,hcp,ok,True,,,433.0,"HCP, Inc. REIT"
+2008-02-14,intercontinentalexchange,ok,True,,,433.0,IntercontinentalExchange Inc.
+2008-05-15,lorillard,not_in_panel,True,,,,
+2008-05-15,ak steel,ok,True,,,376.0,AK Steel Holding Corp.
+2008-05-15,cabot oil and gas,ok,True,,,376.0,Cabot Oil & Gas Corp.
+2008-05-15,intuitive surgical,ok,True,,,376.0,"Intuitive Surgical, Inc."
+2008-05-15,massey energy,ok,True,,,376.0,Massey Energy Co.
+2008-05-15,southwestern energy,ok,True,,,376.0,Southwestern Energy Co.
+2008-08-15,akamai technologies,below_pool_cut,True,0.09741196389550823,5.0,,
+2008-08-15,american capital,already_in_sp500_fund,True,4.404772590860924,5.0,,
+2008-08-15,applied biosystems,below_pool_cut,True,0.024552061744780685,5.0,,
+2008-08-15,frontier communications,below_pool_cut,True,0.18088897382776256,5.0,,
+2008-08-15,honeywell international,not_joined_by_next_report,True,35.077995113233605,5.0,,
+2008-08-15,metlife,not_in_panel,True,,,,
+2008-08-15,peabody energy,not_joined_by_next_report,True,23.09220942482075,5.0,,
+2008-08-15,scripps networks interactive,not_in_panel,True,,,,
+2008-08-15,ust,not_in_panel,True,,,,
+2008-08-15,wendy s arby s,not_in_panel,True,,,,
+2008-08-15,amphenol,ok,True,,,371.0,Amphenol Corp.
+2008-08-15,cf industries,ok,True,,,371.0,"CF Industries Holdings, Inc."
+2008-08-15,davita,ok,True,,,371.0,"DaVita, Inc."
+2008-08-15,dr pepper snapple,ok,True,,,371.0,"Dr. Pepper Snapple Group, Inc."
+2008-08-15,fastenal,ok,True,,,371.0,Fastenal Co.
+2008-08-15,flowserve,ok,True,,,371.0,Flowserve Corp.
+2008-08-15,harris,ok,True,,,371.0,Harris Corp.
+2008-08-15,invesco,ok,True,,,371.0,"Invesco, Ltd."
+2008-08-15,mastercard,ok,True,,,371.0,"MasterCard, Inc. Class A"
+2008-08-15,pioneer natural resources,ok,True,,,371.0,Pioneer Natural Resources Co.
+2008-08-15,salesforce,ok,True,,,371.0,"salesforce.com, inc."
+2008-11-15,life technologies,below_pool_cut,True,0.003044459992768968,4.0,,
+2008-11-15,patterson companies,already_in_sp500_fund,True,3.1229816900824674,4.0,,
+2008-11-15,teva pharmaceutical industries sponsored adr,not_in_panel,True,,,,
+2008-11-15,cephalon,ok,True,,,420.0,"Cephalon, Inc."
+2008-11-15,dentsply international,ok,True,,,420.0,DENTSPLY International Inc.
+2008-11-15,dun and bradstreet,ok,True,,,420.0,The Dun & Bradstreet Corp.
+2008-11-15,equitable resources,ok,True,,,420.0,"Equitable Resources, Inc."
+2008-11-15,flir systems,ok,True,,,420.0,"FLIR Systems, Inc."
+2008-11-15,j m smucker,ok,True,,,420.0,J.M. Smucker Co.
+2008-11-15,mcafee,ok,True,,,420.0,McAfee Inc.
+2008-11-15,nasdaq market,ok,True,,,420.0,Nasdaq Stock Market Inc.
+2008-11-15,owens illinois,ok,True,,,420.0,"Owens-Illinois, Inc."
+2008-11-15,people s united financial,ok,True,,,420.0,People's United Financial Inc.
+2008-11-15,republic services,ok,True,,,420.0,"Republic Services, Inc. Class A"
+2008-11-15,scana,ok,True,,,420.0,SCANA Corp.
+2008-11-15,stericycle,ok,True,,,420.0,"Stericycle, Inc."
+2008-11-15,wisconsin energy,ok,True,,,420.0,Wisconsin Energy Corp.
+2008-11-15,wynn resorts,ok,True,,,420.0,Wynn Resorts Ltd.
+2009-02-14,eqt,not_in_panel,True,,,,
+2009-02-14,denbury resources,ok,True,,,422.0,"Denbury Resources, Inc."
+2009-02-14,diamond offshore drilling,ok,True,,,422.0,"Diamond Offshore Drilling, Inc."
+2009-02-14,health care,ok,True,,,422.0,Health Care Inc. REIT
+2009-02-14,hormel foods,ok,True,,,422.0,Hormel Foods Corp.
+2009-02-14,intercontinentalexchange,ok,True,,,422.0,IntercontinentalExchange Inc.
+2009-02-14,iron mountain,ok,True,,,422.0,"Iron Mountain, Inc."
+2009-02-14,northeast utilities,ok,True,,,422.0,Northeast Utilities
+2009-02-14,o reilly automotive,ok,True,,,422.0,"O'Reilly Automotive, Inc."
+2009-02-14,time warner cable,ok,True,,,422.0,"Time Warner Cable, Inc."
+2009-02-14,ventas,ok,True,,,422.0,"Ventas, Inc. REIT"
+2009-05-15,devry,ok,True,,,346.0,"DeVry, Inc."
+2009-05-15,fmc technologies,ok,True,,,346.0,FMC Technologies Inc.
+2009-05-15,metropcs communications,ok,True,,,346.0,MetroPCS Communications Inc.
+2009-05-15,nasdaq omx,ok,True,,,346.0,"Nasdaq OMX Group, Inc."
+2009-05-15,quanta services,ok,True,,,346.0,"Quanta Services, Inc."
+2009-05-15,western digital,ok,True,,,346.0,Western Digital Corp.
+2009-08-15,allergan united states,already_in_sp500_fund,True,14.478580875172918,3.0,,
+2009-08-15,carefusion,not_in_panel,True,,,,
+2009-08-15,ch robinson worldwide,already_in_sp500_fund,True,8.853603804429126,3.0,,
+2009-08-15,cr bard,already_in_sp500_fund,True,7.415858497039787,3.0,,
+2009-08-15,dr horton,already_in_sp500_fund,True,2.6794000225649626,3.0,,
+2009-08-15,ei du pont de nemours and,already_in_sp500_fund,True,23.14615278847817,3.0,,
+2009-08-15,emc massachusetts,already_in_sp500_fund,True,26.760687538169304,3.0,,
+2009-08-15,exxon mobil,already_in_sp500_fund,True,345.8158721490083,3.0,,
+2009-08-15,hj heinz,already_in_sp500_fund,True,11.249305193030178,3.0,,
+2009-08-15,itt,already_in_sp500_fund,True,7.695879756411712,3.0,,
+2009-08-15,jc penney,already_in_sp500_fund,True,6.070372028678744,3.0,,
+2009-08-15,jm smucker,already_in_sp500_fund,True,5.779210487454634,3.0,,
+2009-08-15,marriott international de,already_in_sp500_fund,True,6.601211866839194,3.0,,
+2009-08-15,patterson cos,already_in_sp500_fund,True,1.9817804308504343,3.0,,
+2009-08-15,progressive,already_in_sp500_fund,True,9.731631067303317,3.0,,
+2009-08-15,raytheon warrants exp 06 16 2011,already_in_sp500_fund,True,17.70201602119898,3.0,,
+2009-08-15,rr donnelley and sons,already_in_sp500_fund,True,2.394511649762471,3.0,,
+2009-08-15,tesoro texas,already_in_sp500_fund,True,1.7669784914481004,3.0,,
+2009-08-15,us bancorp,already_in_sp500_fund,True,34.03886080416218,3.0,,
+2009-08-15,ww grainger,already_in_sp500_fund,True,5.251182759276288,3.0,,
+2009-08-15,zions bancorporation,below_pool_cut,True,0.09993806244096497,3.0,,
+2009-08-15,airgas,ok,True,,,449.0,"Airgas, Inc."
+2009-08-15,fmc,ok,True,,,449.0,FMC Corp.
+2009-08-15,intercontinentalexchange,ok,True,,,449.0,IntercontinentalExchange Inc.
+2009-08-15,red hat,ok,True,,,449.0,"Red Hat, Inc."
+2009-11-15,allergan,already_in_sp500_fund,True,17.324282609792817,3.0,,
+2009-11-15,emc,already_in_sp500_fund,True,34.38310467098067,3.0,,
+2009-11-15,marriott international,already_in_sp500_fund,True,8.338733304528379,3.0,,
+2009-11-15,priceline,not_joined_by_next_report,True,6.580255077984206,3.0,,
+2009-11-15,raytheon warrants exp 6 16 11,already_in_sp500_fund,True,18.84791005277992,3.0,,
+2009-11-15,tesoro,already_in_sp500_fund,True,2.085263856158865,3.0,,
+2009-11-15,cliffs natural resources,ok,True,,,540.0,Cliffs Natural Resources Inc.
+2009-11-15,first solar,ok,True,,,540.0,First Solar Inc.
+2009-11-15,mead johnson nutrition,ok,True,,,540.0,Mead Johnson Nutrition Co. Class A
+2009-11-15,roper industries,ok,True,,,540.0,Roper Industries Inc.
+2009-11-15,ross stores,ok,True,,,540.0,Ross Stores Inc.
+2009-11-15,saic,ok,True,,,540.0,SAIC Inc.
+2009-11-15,visa,ok,True,,,540.0,Visa Inc. Class A
+2010-02-14,pulte,already_in_sp500_fund,True,3.472904244390475,3.5,,
+2010-02-14,raytheon warrants exp 06 16 11,already_in_sp500_fund,True,20.154848241720096,3.5,,
+2010-02-14,stanley black and decker,below_pool_cut,True,0.2975125083904897,3.5,,
+2010-02-14,berkshire hathaway,ok,True,,,490.0,Berkshire Hathaway Inc. Class B
+2010-02-14,discovery communications,ok,True,,,490.0,Discovery Communications Inc. Class A
+2010-02-14,helmerich and payne,ok,True,,,490.0,Helmerich & Payne Inc.
+2010-02-14,intercontinentalexchange,ok,True,,,490.0,IntercontinentalExchange Inc.
+2010-02-14,nrg energy,ok,True,,,490.0,NRG Energy Inc.
+2010-02-14,oneok,ok,True,,,490.0,Oneok Inc.
+2010-02-14,urban outfitters,ok,True,,,490.0,Urban Outfitters Inc.
+2010-05-15,centurylink,already_in_sp500_fund,True,10.592820492385702,3.5,,
+2010-05-15,cerner,not_joined_by_next_report,True,5.928989318539027,3.5,,
+2010-05-15,nextera energy,already_in_sp500_fund,True,14.628142860986983,3.5,,
+2010-05-15,raytheon warrants exp 06 16 2011,already_in_sp500_fund,True,21.861106773886814,3.5,,
+2010-05-15,carmax,ok,True,,,550.0,CarMax Inc.
+2010-08-15,comcast special,already_in_sp500_fund,True,48.99847698924644,3.5,,
+2010-08-15,qep resources,already_in_sp500_fund,True,24.9122414835597,3.5,,
+2010-08-15,xl,already_in_sp500_fund,True,5.491885155850978,3.5,,
+2010-08-15,ace,ok,True,,,491.0,ACE Ltd.
+2010-08-15,intercontinentalexchange,ok,True,,,491.0,IntercontinentalExchange Inc.
+2010-08-15,tyco international,ok,True,,,491.0,Tyco International Ltd.
+2010-11-15,cablevision systems,ok,True,,,548.0,Cablevision Systems Corp. Class A
+2010-11-15,f5 networks,ok,True,,,548.0,F5 Networks Inc.
+2010-11-15,ingersoll rand,ok,True,,,548.0,Ingersoll-Rand PLC
+2010-11-15,netflix,ok,True,,,548.0,NetFlix Inc.
+2010-11-15,newfield exploration,ok,True,,,548.0,Newfield Exploration Co.
+2011-01-03,Motorola Mobility,spinoff_skipped,,,,,
+2011-02-25,Joy Global,ok,False,,,566.0,Joy Global Inc.
+2011-02-28,Covidien,ok,False,,,565.0,Covidien plc
+2011-03-31,Edwards Lifesciences,ok,False,,,518.0,Edwards Lifesciences Corp.
+2011-04-01,BlackRock,ok,False,,,517.0,BlackRock Inc.
+2011-04-27,Chipotle Mexican Grill,ok,False,,,597.0,Chipotle Mexican Grill Inc. Class A
+2011-06-01,Alpha Natural Resources,ok,False,,,596.0,Alpha Natural Resources Inc.
+2011-06-30,Marathon Oil,already_in_sp500_fund,False,37.95129919201146,4.0,,
+2011-07-05,Accenture,ok,False,,,607.0,Accenture plc Class A
+2011-09-23,The Mosaic Company,ok,False,,,529.0,Mosaic Co.
+2011-10-14,TE Connectivity,not_in_panel,False,,,,
+2011-10-31,Xylem,spinoff_skipped,,,,,
+2011-11-18,Cooper Industries,ok,False,,,441.0,Cooper Industries plc
+2011-12-12,AGL Resources.,ok,False,,,440.0,AGL Resources Inc.
+2011-12-16,Dollar Tree,ok,False,,,522.0,Dollar Tree Inc.
+2011-12-16,Perrigo,ok,False,,,522.0,Perrigo Co.
+2011-12-16,BorgWarner,ok,False,,,522.0,BorgWarner Inc.
+2011-12-20,TripAdvisor,spinoff_skipped,,,,,
+2011-12-31,WPX Energy,below_pool_cut,False,0.18723320976442492,4.0,,
+2012-03-13,Crown Castle,ok,False,,,508.0,Crown Castle International Corp.
+2012-04-03,Fossil Group,ok,False,,,571.0,Fossil Inc.
+2012-04-23,Phillips 66,spinoff_skipped,,,,,
+2012-05-17,Kinder Morgan,ok,False,,,576.0,Kinder Morgan Inc.
+2012-05-21,Alexion Pharmaceuticals,ok,False,,,575.0,Alexion Pharmaceuticals Inc.
+2012-06-05,Lam Research,ok,False,,,574.0,Lam Research Corp.
+2012-06-29,Monster Beverage,ok,False,,,508.0,Monster Beverage Corp.
+2012-07-02,Seagate Technology,below_pool_cut,False,0.0,4.0,,
+2012-07-31,Ensco plc,below_pool_cut,False,1.444650345276113,4.0,,
+2012-09-05,LyondellBasell,ok,False,,,544.0,LyondellBasell Industries NV Class A
+2012-10-01,Pentair,spinoff_skipped,,,,,
+2012-10-01,ADT,spinoff_skipped,,,,,
+2012-10-02,Mondelez,not_in_panel,False,,,,
+2012-10-02,Kraft Foods,already_in_sp500_fund,False,73.75986114076272,4.0,,
+2012-10-10,PetSmart,ok,False,,,586.0,PetSmart Inc.
+2012-12-03,Dollar General,ok,False,,,565.0,Dollar General Corp.
+2012-12-11,Garmin,ok,False,,,564.0,Garmin Ltd.
+2012-12-21,Delphi Automotive,ok,False,,,562.0,Delphi Automotive plc
+2013-01-02,AbbVie,spinoff_skipped,,,,,
+2013-02-15,PVH,ok,False,,,566.0,PVH Corp.
+2013-04-30,Regeneron Pharmaceuticals,ok,False,,,650.0,Regeneron Pharmaceuticals Inc.
+2013-05-08,Macerich,ok,False,,,649.0,Macerich Co.
+2013-05-23,Kansas City Southern,ok,False,,,648.0,Kansas City Southern
+2013-06-06,General Motors,ok,False,,,647.0,General Motors Co.
+2013-06-21,Zoetis,spinoff_skipped,,,,,
+2013-07-01,21st Century Fox,not_in_panel,False,,,,
+2013-07-08,Nielsen Holdings,ok,False,,,598.0,Nielsen Holdings NV
+2013-09-10,Delta Air Lines,ok,False,,,577.0,Delta Air Lines Inc.
+2013-09-20,Ametek,ok,False,,,621.0,AMETEK Inc.
+2013-09-20,Vertex Pharmaceuticals,ok,False,,,621.0,Vertex Pharmaceuticals Inc.
+2013-10-29,Transocean,below_pool_cut,False,0.025056143416424134,4.6,,
+2013-11-13,Michael Kors,below_pool_cut,False,0.3151186561360663,4.6,,
+2013-12-02,Allegion,spinoff_skipped,,,,,
+2013-12-10,General Growth Properties,ok,False,,,622.0,General Growth Properties Inc.
+2013-12-23,Facebook,ok,False,,,662.0,Facebook Inc. Class A
+2013-12-23,Mohawk Industries,ok,False,,,662.0,Mohawk Industries Inc.
+2013-12-23,Alliance Data Systems,ok,False,,,662.0,Alliance Data Systems Corp.
+2014-01-24,Tractor Supply,ok,False,,,675.0,Tractor Supply Co.
+2014-03-21,Keurig Green Mountain,not_in_panel,False,,,,
+2014-04-02,Essex Property Trust,ok,False,,,671.0,Essex Property Trust Inc.
+2014-04-03,Google,already_in_sp500_fund,False,323.17928612351267,4.6,,
+2014-05-01,Navient,spinoff_skipped,,,,,
+2014-05-01,Under Armour,ok,False,,,700.0,Under Armour Inc. Class A
+2014-05-08,Avago Technologies,ok,False,,,699.0,Avago Technologies Ltd. Class A
+2014-06-20,Cimarex Energy,ok,False,,,666.0,Cimarex Energy Co.
+2014-07-01,Affiliated Managers Group,ok,False,,,665.0,Affiliated Managers Group Inc.
+2014-07-02,Martin Marietta,ok,False,,,664.0,Martin Marietta Materials Inc.
+2014-08-06,Discovery Communications,already_in_sp500_fund,False,16.107905995566068,5.3,,
+2014-08-18,Mallinckrodt,ok,False,,,647.0,Mallinckrodt plc
+2014-09-20,Universal Health Services,ok,False,,,643.0,Universal Health Services Inc. Class B
+2014-09-20,United Rentals,ok,False,,,643.0,United Rentals Inc.
+2014-11-05,Level 3 Communications,ok,False,,,602.0,Level 3 Communications Inc.
+2014-12-05,Royal Caribbean Cruises,ok,False,,,601.0,Royal Caribbean Cruises Ltd.
+2015-01-27,Endo International,ok,False,,,646.0,Endo International plc
+2015-01-27,HCA Holdings,ok,False,,,646.0,HCA Holdings Inc.
+2015-03-12,Skyworks,ok,False,,,645.0,Skyworks Solutions Inc.
+2015-03-18,Henry Schein,ok,False,,,660.0,Henry Schein Inc.
+2015-03-23,Hanesbrands,ok,False,,,656.0,Hanesbrands Inc.
+2015-03-23,SL Green Realty,ok,False,,,656.0,SL Green Realty Corp.
+2015-03-23,Equinix,ok,False,,,656.0,Equinix Inc.
+2015-03-23,American Airlines Group,ok,False,,,656.0,American Airlines Group Inc.
+2015-04-07,Realty Income Corporation,ok,False,,,655.0,Realty Income Corp.
+2015-06-11,Qorvo,ok,False,,,671.0,Qorvo Inc.
+2015-07-01,Baxalta,spinoff_skipped,,,,,
+2015-07-01,J.B. Hunt,not_in_panel,False,,,,
+2015-07-02,Columbia Pipeline Group,spinoff_skipped,,,,,
+2015-07-06,Kraft Heinz,not_in_panel,False,,,,
+2015-07-08,Advance Auto Parts,ok,False,,,652.0,Advance Auto Parts Inc.
+2015-07-20,PayPal,spinoff_skipped,,,,,
+2015-07-29,Signet Jewelers,ok,False,,,678.0,Signet Jewelers Ltd.
+2015-08-28,Activision Blizzard,ok,False,,,677.0,Activision Blizzard Inc.
+2015-09-02,United Continental Holdings,ok,False,,,676.0,United Continental Holdings Inc.
+2015-09-18,News Corporation Class B,already_in_sp500_fund,False,6.7861764835600065,5.3,,
+2015-09-18,Twenty-First Century Fox Class B,already_in_sp500_fund,False,47.730959427992524,5.3,,
+2015-09-18,Comcast Class K Special,already_in_sp500_fund,False,140.8017758317165,5.3,,
+2015-10-07,Verisk Analytics,ok,False,,,643.0,Verisk Analytics Inc. Class A
+2015-11-02,Hewlett Packard Enterprise,spinoff_skipped,,,,,
+2015-11-18,Synchrony Financial,spinoff_skipped,,,,,
+2015-11-19,Illumina,ok,False,,,590.0,Illumina Inc.
+2015-12-01,CSRA,spinoff_skipped,,,,,
+2015-12-29,Church & Dwight,ok,False,,,625.0,Church & Dwight Co. Inc.
+2016-01-05,Willis Towers Watson,not_in_panel,False,,,,
+2016-01-19,Extra Space Storage,ok,False,,,589.0,Extra Space Storage Inc.
+2016-02-01,Federal Realty Investment Trust,ok,False,,,587.0,Federal Realty Investment Trust
+2016-02-01,Citizens,ok,False,,,587.0,Citizens Financial Group Inc.
+2016-02-22,Concho Resources,ok,False,,,586.0,Concho Resources Inc.
+2016-03-04,American Water Works,ok,False,,,585.0,American Water Works Co. Inc.
+2016-03-07,UDR,ok,False,,,584.0,UDR Inc.
+2016-03-30,Centene Corporation,ok,False,,,545.0,Centene Corp.
+2016-03-30,Hologic,ok,False,,,545.0,Hologic Inc.
+2016-04-04,Foot Locker,ok,False,,,544.0,Foot Locker Inc.
+2016-04-08,Under Armour (Class C),already_in_sp500_fund,False,14.7031612113822,5.3,,
+2016-04-18,Ulta Beauty,not_in_panel,False,,,,
+2016-04-25,Global Payments,ok,False,,,565.0,Global Payments Inc.
+2016-05-03,Acuity Brands,ok,False,,,564.0,Acuity Brands Inc.
+2016-05-13,Alaska Air Group,ok,False,,,563.0,Alaska Air Group Inc.
+2016-05-18,Digital Realty,ok,False,,,562.0,Digital Realty Trust Inc.
+2016-05-23,LKQ Corporation,ok,False,,,561.0,LKQ Corp.
+2016-05-31,Arthur J. Gallagher & Co.,ok,False,,,560.0,Arthur J Gallagher & Co.
+2016-06-03,TransDigm Group,ok,False,,,559.0,TransDigm Group Inc.
+2016-06-22,Fortune Brands Home & Security,ok,False,,,582.0,Fortune Brands Home & Security Inc.
+2016-07-01,Albemarle Corporation,ok,False,,,580.0,Albemarle Corp.
+2016-07-01,Alliant Energy Corp,ok,False,,,580.0,Alliant Energy Corp.
+2016-07-05,Fortive Corp,not_joined_by_next_report,False,4.765333551211518,5.3,,
+2016-09-06,Mettler Toledo,ok,False,,,579.0,Mettler-Toledo International Inc.
+2016-09-08,Charter Communications,ok,False,,,578.0,Charter Communications Inc. Class A
+2016-09-22,The Cooper Companies,ok,False,,,619.0,Cooper Cos. Inc.
+2016-09-30,Coty,below_pool_cut,False,1.1694289971435483,5.3,,
+2016-11-01,Arconic,spinoff_skipped,,,,,
+2016-12-02,Envision Healthcare,ok,False,,,635.0,Envision Healthcare Holdings Inc.
+2016-12-02,Mid-America Apartments,ok,False,,,635.0,Mid-America Apartment Communities Inc.
+2017-01-05,Idexx Laboratories,ok,False,,,669.0,IDEXX Laboratories Inc.
+2017-02-28,Incyte,ok,False,,,668.0,Incyte Corp.
+2017-03-01,Cboe Holdings,ok,False,,,667.0,CBOE Holdings Inc.
+2017-03-02,Regency Centers,ok,False,,,666.0,Regency Centers Corp.
+2017-03-13,Dish Network,ok,False,,,566.0,DISH Network Corp. Class A
+2017-03-16,Synopsys,ok,False,,,570.0,Synopsys Inc.
+2017-03-20,Raymond James Financial,ok,False,,,567.0,Raymond James Financial Inc.
+2017-03-20,Alexandria Real Estate Equities,ok,False,,,567.0,Alexandria Real Estate Equities Inc.
+2017-03-20,Advanced Micro Devices,ok,False,,,567.0,Advanced Micro Devices Inc.
+2017-04-04,DXC Technology,spinoff_skipped,,,,,
+2017-04-05,Gartner,ok,False,,,566.0,Gartner Inc.
+2017-06-02,IHS Markit,ok,False,,,591.0,IHS Markit Ltd.
+2017-06-19,Everest Re,ok,False,,,558.0,Everest Re Group Ltd.
+2017-06-19,Ansys,ok,False,,,558.0,ANSYS Inc.
+2017-06-19,Align Technology,ok,False,,,558.0,Align Technology Inc.
+2017-06-19,Hilton,ok,False,,,558.0,Hilton Worldwide Holdings Inc.
+2017-07-07,Baker Hughes,already_in_sp500_fund,False,24.272065458262258,6.1,,
+2017-07-26,Duke Realty,ok,False,,,582.0,Duke Realty Corp.
+2017-07-26,A. O. Smith,ok,False,,,582.0,AO Smith Corp.
+2017-07-26,ResMed,ok,False,,,582.0,ResMed Inc.
+2017-07-26,MGM Resorts International,ok,False,,,582.0,MGM Resorts International
+2017-07-26,Packaging Corporation of America,ok,False,,,582.0,Packaging Corp. of America
+2017-08-08,Brighthouse Financial,spinoff_skipped,,,,,
+2017-08-29,QuintilesIMS,ok,False,,,581.0,Quintiles IMS Holdings Inc.
+2017-09-01,DuPont,not_joined_by_next_report,False,4.769147701939997,6.1,,
+2017-09-01,SBA Communications,ok,False,,,580.0,SBA Communications Corp. Class A
+2017-09-18,Cadence Design Systems,ok,False,,,583.0,Cadence Design Systems Inc.
+2017-10-13,Norwegian Cruise Line Holdings,ok,False,,,581.0,Norwegian Cruise Line Holdings Ltd.
+2017-11-15,IQVIA,not_in_panel,False,,,,
+2018-01-03,Huntington Ingalls Industries,ok,False,,,625.0,Huntington Ingalls Industries Inc.
+2018-03-07,IPG Photonics,ok,False,,,645.0,IPG Photonics Corp.
+2018-03-19,SVB Financial Group,ok,False,,,608.0,SVB Financial Group
+2018-03-19,Nektar Therapeutics,ok,False,,,608.0,Nektar Therapeutics Class A
+2018-03-19,Take-Two Interactive,ok,False,,,608.0,Take-Two Interactive Software Inc.
+2018-04-04,MSCI,ok,False,,,607.0,MSCI Inc. Class A
+2018-05-31,Abiomed,ok,False,,,621.0,ABIOMED Inc.
+2018-06-05,Evergy,already_in_sp500_fund,False,14.19100117620347,6.1,,
+2018-06-07,Twitter,ok,False,,,620.0,Twitter Inc.
+2018-06-18,HollyFrontier,ok,False,,,641.0,HollyFrontier Corp.
+2018-06-18,Broadridge Financial Solutions,ok,False,,,641.0,Broadridge Financial Solutions Inc.
+2018-06-20,FleetCor Technologies,ok,False,,,640.0,FleetCor Technologies Inc.
+2018-07-02,Copart,ok,False,,,639.0,Copart Inc.
+2018-08-28,Arista Networks,ok,False,,,678.0,Arista Networks Inc.
+2018-09-14,WellCare,ok,False,,,677.0,WellCare Health Plans Inc.
+2018-10-01,Rollins,ok,False,,,699.0,Rollins Inc.
+2018-10-11,Fortinet,ok,False,,,698.0,Fortinet Inc.
+2018-11-06,Keysight,ok,False,,,692.0,Keysight Technologies Inc.
+2018-11-13,Jack Henry & Associates,ok,False,,,691.0,Jack Henry & Associates Inc.
+2018-12-03,Diamondback Energy,ok,False,,,688.0,Diamondback Energy Inc.
+2018-12-03,Maxim Integrated,ok,False,,,688.0,Maxim Integrated Products Inc.
+2018-12-03,Lamb Weston,ok,False,,,688.0,Lamb Weston Holdings Inc.
+2018-12-24,Celanese,ok,False,,,613.0,Celanese Corp. Class A
+2019-01-02,First Republic Bank,ok,False,,,612.0,First Republic Bank
+2019-01-18,Teleflex,ok,False,,,536.0,Teleflex Inc.
+2019-02-15,Atmos Energy,ok,False,,,535.0,Atmos Energy Corp.
+2019-02-27,Wabtec,ok,False,,,366.0,Wabtec Corp.
+2019-03-19,Fox Corporation,spinoff_skipped,,,,,
+2019-03-19,Fox Corporation,spinoff_skipped,,,,,
+2019-04-02,Dow,spinoff_skipped,,,,,
+2019-06-03,Corteva,spinoff_skipped,,,,,
+2019-06-03,DuPont,already_in_sp500_fund,False,121.70358319568653,8.2,,
+2019-06-07,Bemis,not_joined_by_next_report,False,4.784629789680314,8.2,,
+2019-06-11,Amcor,not_joined_by_next_report,False,4.045187004002448,8.2,,
+2019-07-01,MarketAxess,no_snapshot,,,,,
+2019-07-15,T-Mobile US,ok,False,,,470.0,T-Mobile US Inc.
+2019-08-09,IDEX Corporation,ok,False,,,468.0,IDEX Corp.
+2019-08-09,Leidos,ok,False,,,468.0,Leidos Holdings Inc.
+2019-09-23,CDW,ok,False,,,440.0,CDW Corp.
+2019-09-26,NVR,ok,False,,,439.0,NVR Inc.
+2019-10-03,Las Vegas Sands,ok,False,,,438.0,Las Vegas Sands Corp.
+2019-11-21,ServiceNow,ok,False,,,426.0,ServiceNow Inc.
+2019-12-05,W. R. Berkley Corporation,ok,False,,,425.0,WR Berkley Corp.
+2019-12-09,Old Dominion Freight Line,ok,False,,,424.0,Old Dominion Freight Line Inc.
+2019-12-23,Steris,not_us_or_ineligible,False,12.615996411461028,8.2,,
+2019-12-23,Zebra Technologies,ok,False,,,448.0,Zebra Technologies Corp.
+2019-12-23,Live Nation Entertainment,ok,False,,,448.0,Live Nation Entertainment Inc.
+2020-01-28,Paycom,ok,False,,,460.0,Paycom Software Inc.
+2020-03-03,Ingersoll Rand,already_in_sp500_fund,False,31.82336007401026,8.2,,
+2020-04-01,Howmet Aerospace,not_in_panel,False,,,,
+2020-04-03,Otis Worldwide,spinoff_skipped,,,,,
+2020-04-03,Carrier,spinoff_skipped,,,,,
+2020-05-12,Domino's Pizza,ok,False,,,307.0,Domino's Pizza Inc
+2020-05-12,Dexcom,ok,False,,,307.0,DexCom Inc
+2020-05-22,West Pharmaceutical Services,ok,False,,,306.0,West Pharmaceutical Services Inc
+2020-06-22,Tyler Technologies,ok,False,,,377.0,Tyler Technologies Inc
+2020-06-22,Teledyne,ok,False,,,377.0,Teledyne Technologies Inc
+2020-06-22,Bio-Rad Laboratories,ok,False,,,377.0,Bio-Rad Laboratories Inc
+2020-09-21,Catalent,ok,False,,,445.0,Catalent Inc
+2020-09-21,Teradyne,ok,False,,,445.0,Teradyne Inc
+2020-09-21,Etsy,ok,False,,,445.0,Etsy Inc
+2020-10-07,Pool Corporation,ok,False,,,444.0,Pool Corp
+2020-10-09,Vontier,spinoff_skipped,,,,,
+2020-12-21,Tesla,ok,False,,,413.0,Tesla Inc
+2021-01-07,Enphase Energy,ok,False,,,412.0,Enphase Energy Inc
+2021-01-21,Trimble,ok,False,,,463.0,Trimble Inc
+2021-02-12,Monolithic Power Systems,ok,False,,,462.0,Monolithic Power Systems Inc
+2021-03-22,NXP,not_in_panel,False,,,,
+2021-03-22,Caesars Entertainment,ok,False,,,404.0,Caesars Entertainment Inc
+2021-03-22,Generac Holdings,ok,False,,,404.0,Generac Holdings Inc
+2021-03-22,Penn National Gaming,ok,False,,,404.0,Penn National Gaming Inc
+2021-04-20,PTC,ok,False,,,427.0,PTC Inc
+2021-05-14,Charles River Laboratories,ok,False,,,426.0,Charles River Laboratories International Inc
+2021-06-03,Organon & Co.,spinoff_skipped,,,,,
+2021-07-21,Moderna,ok,False,,,395.0,Moderna Inc
+2021-08-30,Bio-Techne,ok,False,,,394.0,Bio-Techne Corp
+2021-09-20,Ceridian,not_us_or_ineligible,False,14.400697689235104,13.1,,
+2021-09-20,Brown & Brown,ok,False,,,399.0,Brown & Brown Inc
+2021-09-20,Match Group,ok,False,,,399.0,Match Group Inc/old
+2021-12-14,EPAM Systems,ok,False,,,386.0,EPAM Systems Inc
+2021-12-20,SolarEdge,not_in_panel,False,,,,
+2021-12-20,FactSet,ok,False,,,383.0,FactSet Research Systems Inc
+2021-12-20,Signature Bank,ok,False,,,383.0,Signature Bank/New York NY
+2022-01-10,Willis Towers Watson,already_in_sp500_fund,False,29.072065906171176,13.1,,
+2022-02-02,Constellation Energy,spinoff_skipped,,,,,
+2022-02-15,Nordson Corporation,ok,False,,,394.0,Nordson Corp
+2022-03-02,Molina Healthcare,ok,False,,,393.0,Molina Healthcare Inc
+2022-04-04,Camden Property Trust,ok,False,,,304.0,Camden Property Trust
+2022-04-11,Warner Bros. Discovery,not_in_panel,False,,,,
+2022-06-08,Vici Properties,ok,False,,,309.0,VICI Properties Inc
+2022-06-21,ON Semiconductor,ok,False,,,265.0,ON Semiconductor Corp
+2022-06-21,Keurig Dr Pepper,ok,False,,,265.0,Keurig Dr Pepper Inc
+2022-09-19,Invitation Homes,ok,False,,,254.0,Invitation Homes Inc
+2022-09-19,CoStar Group,ok,False,,,254.0,CoStar Group Inc
+2022-10-03,EQT Corporation,ok,False,,,252.0,EQT Corp
+2022-10-03,PG&E,ok,False,,,252.0,PG&E Corp
+2022-10-12,Targa Resources,ok,False,,,250.0,Targa Resources Corp
+2022-11-01,Arch Capital Group,ok,False,,,198.0,Arch Capital Group Ltd
+2022-12-15,MasterBrand,spinoff_skipped,,,,,
+2022-12-19,First Solar,ok,False,,,258.0,First Solar Inc
+2022-12-22,Steel Dynamics,ok,False,,,257.0,Steel Dynamics Inc
+2023-01-04,GE HealthCare,spinoff_skipped,,,,,
+2023-03-15,Insulet,ok,False,,,326.0,Insulet Corp
+2023-03-15,Bunge Global,ok,False,,,326.0,Bunge Ltd
+2023-03-20,Fair Isaac,ok,False,,,325.0,Fair Isaac Corp
+2023-05-04,Axon Enterprise,ok,False,,,314.0,Axon Enterprise Inc
+2023-06-20,Palo Alto Networks,ok,False,,,286.0,Palo Alto Networks Inc
+2023-08-25,Kenvue,not_in_panel,False,,,,
+2023-09-18,Airbnb,ok,False,,,282.0,Airbnb Inc
+2023-09-18,Blackstone,ok,False,,,282.0,Blackstone Inc
+2023-10-02,Veralto,spinoff_skipped,,,,,
+2023-10-18,Hubbell,ok,False,,,257.0,Hubbell Inc
+2023-10-18,Lululemon Athletica,ok,False,,,257.0,Lululemon Athletica Inc
+2023-12-18,Builders FirstSource,ok,False,,,265.0,Builders FirstSource Inc
+2023-12-18,Jabil,ok,False,,,265.0,Jabil Inc
+2023-12-18,Uber,ok,False,,,265.0,Uber Technologies Inc
+2024-03-18,Deckers Brands,below_pool_cut,False,0.39968793570004973,15.8,,
+2024-03-18,Supermicro,not_in_panel,False,,,,
+2024-04-01,Solventum,spinoff_skipped,,,,,
+2024-04-02,GE Vernova,spinoff_skipped,,,,,
+2024-05-08,Vistra,ok,False,,,227.0,Vistra Corp
+2024-06-24,KKR,ok,False,,,216.0,KKR & Co Inc
+2024-06-24,CrowdStrike,ok,False,,,216.0,Crowdstrike Holdings Inc
+2024-06-24,GoDaddy,ok,False,,,216.0,GoDaddy Inc
+2024-09-23,Erie Indemnity,not_in_panel,False,,,,
+2024-09-23,Palantir Technologies,ok,False,,,246.0,Palantir Technologies Inc
+2024-09-23,Dell Technologies,ok,False,,,246.0,Dell Technologies Inc
+2024-09-30,Amentum,spinoff_skipped,,,,,
+2024-11-26,Texas Pacific Land Corporation,ok,False,,,241.0,Texas Pacific Land Corp
+2024-12-23,Lennox International,ok,False,,,284.0,Lennox International Inc
+2024-12-23,"Workday, Inc.",ok,False,,,284.0,Workday Inc
+2024-12-23,Apollo Global Management,ok,False,,,284.0,Apollo Global Management Inc
+2025-03-24,TKO Group Holdings,ok,False,,,200.0,TKO Group Holdings Inc
+2025-03-24,DoorDash,ok,False,,,200.0,DoorDash Inc
+2025-03-24,Expand Energy,ok,False,,,200.0,Expand Energy Corp
+2025-03-24,"Williams-Sonoma, Inc.",ok,False,,,200.0,Williams-Sonoma Inc
+2025-05-19,Coinbase,ok,False,,,170.0,Coinbase Global Inc
+2025-07-09,Datadog,ok,False,,,152.0,Datadog Inc
+2025-07-18,The Trade Desk,ok,False,,,165.0,Trade Desk Inc/The
+2025-07-23,"Block, Inc.",ok,False,,,164.0,Block Inc
+2025-08-28,Interactive Brokers,ok,False,,,163.0,Interactive Brokers Group Inc
+2025-09-22,AppLovin,ok,False,,,183.0,AppLovin Corp
+2025-09-22,Robinhood Markets,ok,False,,,183.0,Robinhood Markets Inc
+2025-09-22,Emcor,ok,False,,,183.0,EMCOR Group Inc
+2025-10-30,Solstice Advanced Materials,spinoff_skipped,,,,,
+2025-11-03,Qnity Electronics,spinoff_skipped,,,,,
+2025-11-28,Sandisk,ok,False,,,183.0,Sandisk Corp/DE
+2025-12-11,Ares Management,ok,False,,,182.0,Ares Management Corp
+2025-12-22,Carvana,ok,False,,,197.0,Carvana Co
+2025-12-22,CRH,ok,False,,,197.0,CRH PLC
+2025-12-22,Comfort Systems USA,ok,False,,,197.0,Comfort Systems USA Inc
+2026-02-09,Ciena,ok,False,,,186.0,Ciena Corp
+2026-03-23,EchoStar,ok,False,,,204.0,EchoStar Corp
+2026-03-23,Coherent Corp.,ok,False,,,204.0,Coherent Corp
+2026-03-23,Lumentum,ok,False,,,204.0,Lumentum Holdings Inc
+2026-03-23,Vertiv,ok,False,,,204.0,Vertiv Holdings Co
+2026-04-09,Casey's,ok,False,,,203.0,Casey's General Stores Inc
+2026-05-07,Veeva Systems,ok,False,,,186.0,Veeva Systems Inc
+2026-06-01,FedEx Freight,spinoff_skipped,,,,,
+2026-06-22,Flex Ltd.,ok,False,,,221.0,Flex Ltd
+2026-06-22,Marvell Technology,ok,False,,,221.0,Marvell Technology Inc
+2026-06-29,Honeywell Aerospace,spinoff_skipped,,,,,
+2026-08-05,Ferguson Enterprises,not_joined_by_next_report,False,45.99228767705045,22.7,,
+2026-08-18,Reddit,not_joined_by_next_report,False,23.394563516908455,22.7,,
+2026-09-21,"Illumina, Inc.",not_joined_by_next_report,False,32.460524580810734,22.7,,
+2026-09-21,Everpure,not_joined_by_next_report,False,29.009179488350956,22.7,,
+2026-09-21,Bloom Energy,not_joined_by_next_report,False,55.35535391915613,22.7,,
+2026-10-01,Vylor,spinoff_skipped,,,,,
+2026-10-06,Twilio,not_joined_by_next_report,False,34.82099954444589,22.7,,
+2026-10-30,"Okta, Inc.",not_joined_by_next_report,False,29.162685057972258,22.7,,
+2026-11-18,PENDING,pending,,,,222.0,
